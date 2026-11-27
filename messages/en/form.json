@@ -79,5 +79,7 @@
   },
   "honeypot": "Leave this field empty",
   "privacy": "We'll use your details only to reply to your inquiry.",
-  "privacyLink": "Privacy policy"
+  "privacyLink": "Privacy policy",
+  "budgetPlaceholderShort": "e.g. USD 1,500",
+  "methodLegendShort": "How should we reach you?"
 }

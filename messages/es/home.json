@@ -208,7 +208,8 @@
         ],
         "detail": "Sitios diseñados a medida, rápidos y preparados para SEO, pensados para que te encuentren y te consulten.",
         "href": "/servicios/desarrollo-web",
-        "slug": "desarrollo-web"
+        "slug": "desarrollo-web",
+        "ideal": "Para negocios que arrancan o quieren renovar su web"
       },
       {
         "title": "Sistemas y plataformas",
@@ -220,7 +221,8 @@
         ],
         "detail": "Aplicaciones con usuarios, roles y lógica propia, construidas sobre una base que permite crecer.",
         "href": "/servicios/plataformas-digitales",
-        "slug": "plataformas-digitales"
+        "slug": "plataformas-digitales",
+        "ideal": "Para operaciones que ya no entran en una planilla"
       },
       {
         "title": "Integraciones",
@@ -232,7 +234,8 @@
         ],
         "detail": "Conectamos tu sistema con las herramientas y servicios que ya usás, para que la información no se cargue dos veces.",
         "href": "/servicios/software-a-medida",
-        "slug": "software-a-medida"
+        "slug": "software-a-medida",
+        "ideal": "Para equipos que cargan lo mismo en varios lados"
       },
       {
         "title": "Automatización",
@@ -244,7 +247,8 @@
         ],
         "detail": "Las tareas repetitivas dejan de hacerse a mano y la operación gana tiempo y orden.",
         "href": "/servicios/software-a-medida",
-        "slug": "software-a-medida"
+        "slug": "software-a-medida",
+        "ideal": "Para tareas que se repiten todos los días"
       }
     ]
   },
@@ -264,29 +268,73 @@
     "nodes": {
       "nodo": {
         "name": "Nodo CRM",
-        "text": "Clientes, leads y oportunidades de tu equipo en un solo lugar."
+        "text": "El CRM de Kodexa. Ordena el seguimiento de cada cliente, desde el primer contacto hasta el cierre.",
+        "tags": [
+          "Leads",
+          "Contactos",
+          "Oportunidades",
+          "Equipo"
+        ],
+        "href": "/productos/nodo",
+        "cta": "Conocer Nodo"
       },
       "nexo": {
         "name": "Nexo",
-        "text": "Atiende por WhatsApp, responde consultas y agenda turnos."
+        "text": "Asistente con IA para WhatsApp. Responde consultas, agenda turnos y cada conversación llega a Nodo como lead.",
+        "tags": [
+          "WhatsApp",
+          "Turnos",
+          "Respuestas con IA"
+        ],
+        "href": "/productos/nexo",
+        "cta": "Conocer Nexo"
       },
       "web": {
         "name": "Desarrollo web",
-        "text": "Sitios, landings y plataformas diseñadas a medida."
+        "text": "Sitios, landings y plataformas diseñadas a medida, rápidas y preparadas para que te encuentren.",
+        "tags": [
+          "Sitios institucionales",
+          "Landing pages",
+          "Tiendas online"
+        ],
+        "href": "/servicios/desarrollo-web",
+        "cta": "Ver servicio"
       },
       "integraciones": {
         "name": "Integraciones",
-        "text": "APIs, pasarelas de pago y servicios externos conectados a tu operación."
+        "text": "Conectamos tu operación con APIs, pasarelas de pago y los servicios que ya usás.",
+        "tags": [
+          "APIs",
+          "Pasarelas de pago",
+          "Sincronización de datos"
+        ],
+        "href": "/servicios/software-a-medida",
+        "cta": "Ver servicio"
       },
       "automatizacion": {
         "name": "Automatizaciones",
-        "text": "Procesos y flujos de trabajo que dejan de hacerse a mano."
+        "text": "Procesos y flujos de trabajo que dejan de hacerse a mano, para ganar tiempo y orden.",
+        "tags": [
+          "Procesos",
+          "Flujos de trabajo",
+          "Conexión entre herramientas"
+        ],
+        "href": "/servicios/software-a-medida",
+        "cta": "Ver servicio"
       },
       "infraestructura": {
         "name": "Infraestructura",
-        "text": "Puesta en producción, hosting y despliegue de cada solución."
+        "text": "Puesta en producción, hosting y despliegue de cada solución que desarrollamos.",
+        "tags": [
+          "Puesta en producción",
+          "Hosting",
+          "Despliegue"
+        ],
+        "href": "/servicios",
+        "cta": "Ver servicios"
       }
-    }
+    },
+    "includes": "Incluye"
   },
   "projects": {
     "eyebrow": "Proyectos",

@@ -4,7 +4,7 @@ import { Link } from "@/components/i18n/link"
 import { ButtonLink } from "@/components/ui/button"
 import { ArrowRight, ArrowUpRight, Check, Whatsapp } from "@/components/ui/icons"
 import { ContactForm } from "@/components/forms/contact-form"
-import { EcosystemMap, type EcoKey } from "@/components/visuals/ecosystem-map"
+import { EcosystemMap, type EcoKey, type EcoNode } from "@/components/visuals/ecosystem-map"
 import { ProcessTimeline } from "@/components/sections/process-timeline"
 import { getContent } from "@/lib/content"
 import type { Product } from "@/lib/content/products"
@@ -219,7 +219,7 @@ const SPAN = ["lg:col-span-7", "lg:col-span-5", "lg:col-span-5", "lg:col-span-7"
 
 export async function SolutionsSection() {
   const { t } = await getT()
-  const areas = t.raw<{ title: string; items: string[]; detail: string; href: string; slug: string }[]>("home.solutions.areas")
+  const areas = t.raw<{ title: string; items: string[]; detail: string; ideal: string; href: string; slug: string }[]>("home.solutions.areas")
   return (
     <section id="soluciones" aria-labelledby="solutions-title" className="relative scroll-mt-24 bg-white py-24 md:py-36">
       <div className="wrap">
@@ -247,28 +247,33 @@ export async function SolutionsSection() {
                 </svg>
               </div>
               <h3 className="t-h3 mt-2 !text-[clamp(1.5rem,1.2rem+0.9vw,2rem)]">{a.title}</h3>
-              <ul className="mt-5 grid gap-x-6 gap-y-2 text-[0.95rem] text-ink-soft sm:grid-cols-2">
+              <p className="mt-3 inline-flex w-fit items-start gap-2 rounded-2xl bg-brand/[0.07] px-3 py-1 text-[0.8rem] font-medium text-brand-ink ring-1 ring-brand/15 sm:items-center sm:rounded-full">
+                <span aria-hidden="true" className="mt-[0.45rem] h-1.5 w-1.5 shrink-0 rounded-full bg-brand sm:mt-0" />
+                {a.ideal}
+              </p>
+              <p className="mt-5 max-w-xl text-[1.02rem] leading-relaxed text-ink-soft">{a.detail}</p>
+              <ul className="mt-6 flex flex-wrap gap-2">
                 {a.items.map((it) => (
-                  <li key={it} className="flex items-center gap-2.5">
-                    <span aria-hidden="true" className="h-1 w-1 shrink-0 rounded-full bg-brand/60" />
+                  <li key={it} className="inline-flex items-center gap-1.5 rounded-full border border-line bg-white px-3 py-1.5 text-[0.85rem] text-ink transition-colors duration-300 group-hover:border-brand/20">
+                    <Check width={13} height={13} aria-hidden="true" className="shrink-0 text-brand" />
                     {it}
                   </li>
                 ))}
               </ul>
-              <div className="mt-auto grid grid-rows-[0fr] transition-[grid-template-rows] duration-500 ease-out group-hover:grid-rows-[1fr] group-focus-within:grid-rows-[1fr] [@media(hover:none)]:grid-rows-[1fr]">
-                <div className="overflow-hidden">
-                  <p className="max-w-md pt-6 text-[0.95rem] text-ink-soft">{a.detail}</p>
-                </div>
-              </div>
-              <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-line pt-5 text-sm font-medium">
-                <Link href={a.href} className="inline-flex items-center gap-1.5 text-ink transition-colors hover:text-brand-ink">
+              <div className="mt-auto flex flex-wrap items-center gap-x-6 gap-y-3 pt-8">
+                <Link
+                  href={a.href}
+                  className="group/btn inline-flex items-center gap-3 rounded-full bg-ink py-1.5 pl-5 pr-1.5 text-sm font-medium text-white shadow-[0_14px_30px_-18px_rgb(16_17_20/0.7)] transition-all duration-300 hover:bg-brand hover:shadow-[var(--shadow-brand)] focus-visible:bg-brand"
+                >
                   {t("home.solutions.more")}<span className="sr-only"> ({a.title})</span>
-                  <ArrowRight width={15} height={15} className="transition-transform duration-300 group-hover:translate-x-1" />
+                  <span aria-hidden="true" className="grid h-8 w-8 place-items-center rounded-full bg-white/12 transition-all duration-300 group-hover:bg-brand group-hover/btn:bg-white group-hover/btn:text-brand-ink">
+                    <ArrowRight width={15} height={15} className="transition-transform duration-300 group-hover/btn:translate-x-0.5" />
+                  </span>
                 </Link>
                 <ButtonLink
                   href={`/contacto?servicio=${a.slug}#formulario`}
                   variant="ghost"
-                  className="!px-0 !py-0 text-ink-faint hover:!bg-transparent hover:text-brand-ink"
+                  className="!px-0 !py-0 text-sm font-medium text-ink-soft underline decoration-ink/20 underline-offset-[6px] transition-colors hover:!bg-transparent hover:text-brand-ink hover:decoration-brand"
                   event="service_cta_click"
                   eventProps={{ location: "home_solutions", service: a.slug }}
                 >
@@ -288,7 +293,7 @@ export async function SolutionsSection() {
 export async function EcosystemSection() {
   const { t } = await getT()
   const keys: EcoKey[] = ["nodo", "nexo", "web", "integraciones", "automatizacion", "infraestructura"]
-  const nodes = Object.fromEntries(keys.map((k) => [k, { name: t(`home.ecosystem.nodes.${k}.name`), text: t(`home.ecosystem.nodes.${k}.text`) }])) as Record<EcoKey, { name: string; text: string }>
+  const nodes = t.raw<Record<EcoKey, EcoNode>>("home.ecosystem.nodes")
   return (
     <section id="ecosistema" aria-labelledby="ecosystem-title" className="on-dark relative scroll-mt-24 overflow-hidden bg-ink py-24 text-white md:py-36">
       <div aria-hidden="true" className="absolute left-1/2 top-0 h-px w-[70%] -translate-x-1/2 bg-[linear-gradient(90deg,transparent,rgb(100_133_242/0.6),transparent)]" />
@@ -304,6 +309,7 @@ export async function EcosystemSection() {
               legendAvailable: t("home.ecosystem.legendAvailable"),
               legendProject: t("home.ecosystem.legendProject"),
               connectsWith: t("home.ecosystem.connectsWith"),
+              includes: t("home.ecosystem.includes"),
               nodes,
             }}
           />

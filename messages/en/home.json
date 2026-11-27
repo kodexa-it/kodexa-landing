@@ -208,7 +208,8 @@
         ],
         "detail": "Custom-designed, fast, SEO-ready websites built so people find you and get in touch.",
         "href": "/servicios/desarrollo-web",
-        "slug": "desarrollo-web"
+        "slug": "desarrollo-web",
+        "ideal": "For businesses starting out or renewing their website"
       },
       {
         "title": "Systems & platforms",
@@ -220,7 +221,8 @@
         ],
         "detail": "Applications with users, roles and their own logic, built on a foundation that can grow.",
         "href": "/servicios/plataformas-digitales",
-        "slug": "plataformas-digitales"
+        "slug": "plataformas-digitales",
+        "ideal": "For operations that no longer fit in a spreadsheet"
       },
       {
         "title": "Integrations",
@@ -232,7 +234,8 @@
         ],
         "detail": "We connect your system with the tools and services you already use, so information is never entered twice.",
         "href": "/servicios/software-a-medida",
-        "slug": "software-a-medida"
+        "slug": "software-a-medida",
+        "ideal": "For teams entering the same data in several places"
       },
       {
         "title": "Automation",
@@ -244,7 +247,8 @@
         ],
         "detail": "Repetitive tasks stop being done by hand, and your operation gains time and order.",
         "href": "/servicios/software-a-medida",
-        "slug": "software-a-medida"
+        "slug": "software-a-medida",
+        "ideal": "For tasks that repeat every single day"
       }
     ]
   },
@@ -264,29 +268,73 @@
     "nodes": {
       "nodo": {
         "name": "Nodo CRM",
-        "text": "Your team's customers, leads and opportunities in one place."
+        "text": "Kodexa's CRM. It organizes the follow-up of every customer, from first contact to close.",
+        "tags": [
+          "Leads",
+          "Contacts",
+          "Opportunities",
+          "Team"
+        ],
+        "href": "/productos/nodo",
+        "cta": "Discover Nodo"
       },
       "nexo": {
         "name": "Nexo",
-        "text": "Answers on WhatsApp, replies to inquiries and books appointments."
+        "text": "AI assistant for WhatsApp. It answers questions, books appointments and every conversation reaches Nodo as a lead.",
+        "tags": [
+          "WhatsApp",
+          "Appointments",
+          "AI replies"
+        ],
+        "href": "/productos/nexo",
+        "cta": "Discover Nexo"
       },
       "web": {
         "name": "Web development",
-        "text": "Websites, landing pages and platforms designed from scratch."
+        "text": "Custom-designed websites, landing pages and platforms, fast and ready to be found.",
+        "tags": [
+          "Corporate sites",
+          "Landing pages",
+          "Online stores"
+        ],
+        "href": "/servicios/desarrollo-web",
+        "cta": "See service"
       },
       "integraciones": {
         "name": "Integrations",
-        "text": "APIs, payment gateways and external services connected to your operation."
+        "text": "We connect your operation with APIs, payment gateways and the services you already use.",
+        "tags": [
+          "APIs",
+          "Payment gateways",
+          "Data sync"
+        ],
+        "href": "/servicios/software-a-medida",
+        "cta": "See service"
       },
       "automatizacion": {
         "name": "Automation",
-        "text": "Processes and workflows that stop being done by hand."
+        "text": "Processes and workflows that stop being done by hand, so you gain time and order.",
+        "tags": [
+          "Processes",
+          "Workflows",
+          "Tool connections"
+        ],
+        "href": "/servicios/software-a-medida",
+        "cta": "See service"
       },
       "infraestructura": {
         "name": "Infrastructure",
-        "text": "Going live, hosting and deployment for every solution."
+        "text": "Go-live, hosting and deployment of every solution we build.",
+        "tags": [
+          "Go-live",
+          "Hosting",
+          "Deployment"
+        ],
+        "href": "/servicios",
+        "cta": "See services"
       }
-    }
+    },
+    "includes": "Includes"
   },
   "projects": {
     "eyebrow": "Projects",

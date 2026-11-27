@@ -2,6 +2,7 @@
 
 import { useState } from "react"
 import { cn } from "@/lib/utils"
+import { Link } from "@/components/i18n/link"
 
 /**
  * Mapa del ecosistema Kodexa. Kodexa es el núcleo de desarrollo e integración;
@@ -12,6 +13,7 @@ import { cn } from "@/lib/utils"
 
 export type EcoKey = "nodo" | "nexo" | "web" | "integraciones" | "automatizacion" | "infraestructura"
 type Kind = "available" | "project"
+export type EcoNode = { name: string; text: string; tags: string[]; href: string; cta: string }
 
 const POS: Record<EcoKey, [number, number]> = {
   infraestructura: [22, 20],
@@ -53,12 +55,14 @@ type Labels = {
   legendAvailable: string
   legendProject: string
   connectsWith: string
-  nodes: Record<EcoKey, { name: string; text: string }>
+  includes: string
+  nodes: Record<EcoKey, EcoNode>
 }
 
 export function EcosystemMap({ labels }: { labels: Labels }) {
   const [active, setActive] = useState<EcoKey>("nodo")
-  const related = LINKS.filter(([a, b]) => a === active || b === active).map(([a, b, kind]) => ({ key: a === active ? b : a, kind }))
+  const relatedOf = (n: EcoKey) => LINKS.filter(([a, b]) => a === n || b === n).map(([a, b, kind]) => ({ key: a === n ? b : a, kind }))
+  const related = relatedOf(active)
   const isRelated = (k: EcoKey) => k === active || related.some((r) => r.key === k)
 
   return (
@@ -119,7 +123,7 @@ export function EcosystemMap({ labels }: { labels: Labels }) {
             <circle cx={C[0]} cy={C[1]} r="64" fill="url(#eco-core)" />
             <circle cx={C[0]} cy={C[1]} r="64" fill="none" stroke="#ffffff" strokeOpacity="0.5" />
             <circle cx={C[0]} cy={C[1]} r="88" fill="none" stroke="#6485f2" strokeOpacity="0.35" className="eco-pulse" />
-            <svg x={C[0] - 22} y={C[1] - 24} width="44" height="48" viewBox="150 122 215 240" fill="#ffffff" stroke="#ffffff" strokeWidth="22" strokeLinejoin="round">
+            <svg x={C[0] - 22} y={C[1] - 24} width="44" height="48" viewBox="150 122 215 240" fill="#101114" stroke="#101114" strokeWidth="22" strokeLinejoin="round">
               <path d="M171 146h66v96l-68 100h-2c-6 0-1-6-1-10Z" />
               <path d="M252 238 334 148h12v90Z" />
               <path d="M254 258 342 316v26h-88Z" />
@@ -158,25 +162,63 @@ export function EcosystemMap({ labels }: { labels: Labels }) {
         <p className="mt-6 text-center font-mono text-[0.7rem] uppercase tracking-[0.16em] text-white/40 lg:hidden">{labels.hint}</p>
       </div>
 
-      <div aria-live="polite" className="rounded-[1.75rem] border border-white/10 bg-white/[0.04] p-7 backdrop-blur-xl md:p-8">
-        <p className="font-mono text-[0.7rem] uppercase tracking-[0.18em] text-brand-soft">0{ORDER.indexOf(active) + 1} / 06</p>
-        <h3 className="t-h3 mt-4 text-white">{labels.nodes[active].name}</h3>
-        <p className="mt-3 text-white/65">{labels.nodes[active].text}</p>
+      <div className="rounded-[1.75rem] border border-white/10 bg-white/[0.04] p-7 backdrop-blur-xl md:p-8">
+        {/* Todas las piezas comparten la misma celda: la card toma la altura de la más larga y no salta al cambiar. */}
+        <div aria-live="polite" className="grid">
+          {ORDER.map((k) => {
+            const on = k === active
+            const node = labels.nodes[k]
+            return (
+              <div
+                key={k}
+                aria-hidden={!on}
+                className={cn(
+                  "[grid-area:1/1] flex flex-col transition-[opacity,transform] duration-300 ease-out",
+                  on ? "visible translate-y-0 opacity-100" : "invisible translate-y-1 opacity-0",
+                )}
+              >
+                <p className="font-mono text-[0.7rem] uppercase tracking-[0.18em] text-brand-soft">0{ORDER.indexOf(k) + 1} / 06</p>
+                <h3 className="t-h3 mt-4 text-white">{node.name}</h3>
+                <p className="mt-3 text-white/65">{node.text}</p>
 
-        <p className="mt-8 font-mono text-[0.7rem] uppercase tracking-[0.18em] text-white/40">{labels.connectsWith}</p>
-        <ul className="mt-3 divide-y divide-white/10 border-y border-white/10">
-          {related.map((r) => (
-            <li key={r.key}>
-              <button type="button" onClick={() => setActive(r.key)} className="flex w-full items-center justify-between gap-4 py-3 text-left text-[0.95rem] text-white/85 transition-colors hover:text-white">
-                {labels.nodes[r.key].name}
-                <span className={cn("inline-flex shrink-0 items-center gap-2 text-xs", r.kind === "available" ? "text-brand-soft" : "text-white/45")}>
-                  <span aria-hidden="true" className={cn("inline-block h-px w-5", r.kind === "available" ? "bg-brand-soft" : "border-t border-dashed border-white/50")} />
-                  <span className="hidden sm:inline">{r.kind === "available" ? labels.legendAvailable : labels.legendProject}</span>
-                </span>
-              </button>
-            </li>
-          ))}
-        </ul>
+                <p className="mt-6 font-mono text-[0.7rem] uppercase tracking-[0.18em] text-white/40">{labels.includes}</p>
+                <ul className="mt-3 flex flex-wrap gap-2">
+                  {node.tags.map((tag) => (
+                    <li key={tag} className="rounded-full border border-white/12 bg-white/[0.06] px-3 py-1 text-[0.8rem] text-white/85">{tag}</li>
+                  ))}
+                </ul>
+
+                <p className="mt-7 font-mono text-[0.7rem] uppercase tracking-[0.18em] text-white/40">{labels.connectsWith}</p>
+                <ul className="mt-3 divide-y divide-white/10 border-y border-white/10">
+                  {relatedOf(k).map((r) => (
+                    <li key={r.key}>
+                      <button type="button" tabIndex={on ? 0 : -1} onClick={() => setActive(r.key)} className="flex w-full items-center justify-between gap-4 py-2.5 text-left text-[0.95rem] text-white/85 transition-colors hover:text-white">
+                        {labels.nodes[r.key].name}
+                        <span className={cn("inline-flex shrink-0 items-center gap-2 text-xs", r.kind === "available" ? "text-brand-soft" : "text-white/45")}>
+                          <span aria-hidden="true" className={cn("inline-block h-px w-5", r.kind === "available" ? "bg-brand-soft" : "border-t border-dashed border-white/50")} />
+                          <span className="hidden sm:inline">{r.kind === "available" ? labels.legendAvailable : labels.legendProject}</span>
+                        </span>
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+
+                <div className="mt-auto pt-7">
+                <Link
+                  href={node.href}
+                  tabIndex={on ? 0 : -1}
+                  className="group/eco inline-flex w-fit items-center gap-3 rounded-full bg-white py-1.5 pl-5 pr-1.5 text-sm font-medium text-ink transition-colors duration-300 hover:bg-brand hover:text-white"
+                >
+                  {node.cta}<span className="sr-only"> — {node.name}</span>
+                  <span aria-hidden="true" className="grid h-8 w-8 place-items-center rounded-full bg-ink text-white transition-colors duration-300 group-hover/eco:bg-white group-hover/eco:text-brand-ink">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="transition-transform duration-300 group-hover/eco:translate-x-0.5"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+                  </span>
+                </Link>
+                </div>
+              </div>
+            )
+          })}
+        </div>
 
         <div className="mt-6 flex flex-col gap-2 text-xs text-white/50 sm:flex-row sm:gap-5">
           <span className="inline-flex items-center gap-2"><span aria-hidden="true" className="inline-block h-0.5 w-6 rounded bg-brand" />{labels.legendAvailable}</span>

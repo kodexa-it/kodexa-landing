@@ -14,6 +14,7 @@ import type { LeadType, ProductInterest } from "@/lib/content/products"
 import { Button, ButtonLink } from "@/components/ui/button"
 import { WhatsappLink } from "@/components/ui/whatsapp-link"
 import { Whatsapp } from "@/components/ui/icons"
+import { cn } from "@/lib/utils"
 
 // Mismo proxy y mismo formulario que usa kodexa.ar hoy (ver app/api/forminit/route.ts).
 const forminit = new Forminit({ proxyUrl: "/api/forminit" })
@@ -290,6 +291,7 @@ export function ContactForm({ variant = "general", source = "contacto", defaultP
   const invalid = (k: keyof LeadErrors, idKey: string = k) =>
     errors[k] ? { "aria-invalid": true as const, "aria-describedby": id(`${idKey}-err`) } : {}
 
+  const f = isQuick ? `${field} !py-3` : field
   const container = isQuick
     ? "relative rounded-[1.75rem] bg-paper p-6 text-ink shadow-[0_40px_80px_-30px_rgb(0_0_0/0.6)] md:p-8"
     : "glass relative p-6 text-ink md:p-10"
@@ -317,6 +319,25 @@ export function ContactForm({ variant = "general", source = "contacto", defaultP
 
   const skipMessage = directMessage()
 
+  const budgetField = isProduct ? null : (
+          <div className={isQuick ? undefined : "md:col-span-2"}>
+            <label htmlFor={id("budget")} className={labelCls}>
+              {t("form.budget")} <span className="font-normal text-ink-faint">{t("form.optional")}</span>
+            </label>
+            <input
+              id={id("budget")}
+              type="text"
+              value={values.budget}
+              onChange={(e) => set("budget", e.target.value)}
+              maxLength={LIMITS.budgetMax}
+              placeholder={isQuick ? t("form.budgetPlaceholderShort") : t("form.budgetPlaceholder")}
+              className={f}
+              {...invalid("budget")}
+            />
+            <FieldError id={id("budget-err")} msg={errors.budget} />
+          </div>
+  )
+
   return (
     <form
       ref={formRef}
@@ -333,7 +354,7 @@ export function ContactForm({ variant = "general", source = "contacto", defaultP
       aria-describedby={error ? id("error") : undefined}
       className={container}
     >
-      <div className="grid gap-6 md:grid-cols-2">
+      <div className={cn("grid md:grid-cols-2", isQuick ? "gap-x-4 gap-y-5" : "gap-6")}>
         {/* Anti-spam: campo invisible para personas (los bots suelen completarlo). */}
         <div aria-hidden="true" className="absolute -left-[9999px] h-px w-px overflow-hidden">
           <label htmlFor={id("hp")}>{t("form.honeypot")}</label>
@@ -351,7 +372,7 @@ export function ContactForm({ variant = "general", source = "contacto", defaultP
             maxLength={LIMITS.nameMax}
             autoComplete="name"
             placeholder={t("form.namePlaceholder")}
-            className={field}
+            className={f}
             {...invalid("name")}
           />
           <FieldError id={id("name-err")} msg={errors.name} />
@@ -368,7 +389,7 @@ export function ContactForm({ variant = "general", source = "contacto", defaultP
             maxLength={LIMITS.businessMax}
             autoComplete="organization"
             placeholder={t("form.businessPlaceholder")}
-            className={field}
+            className={f}
             {...invalid("business")}
           />
           <FieldError id={id("business-err")} msg={errors.business} />
@@ -377,16 +398,16 @@ export function ContactForm({ variant = "general", source = "contacto", defaultP
         {isProduct ? (
           <div className="md:col-span-2">
             <label htmlFor={id("interest")} className={labelCls}>{t("form.interest")}</label>
-            <select id={id("interest")} value={productInterest} onChange={(e) => setProductInterest(e.target.value as ProductInterest)} className={field}>
+            <select id={id("interest")} value={productInterest} onChange={(e) => setProductInterest(e.target.value as ProductInterest)} className={f}>
               {productInterests.map((p) => (
                 <option key={p.value} value={p.value}>{t(`form.interests.${p.value}`)}</option>
               ))}
             </select>
           </div>
         ) : (
-          <div className="md:col-span-2">
+          <div className={isQuick ? undefined : "md:col-span-2"}>
             <label htmlFor={id("type")} className={labelCls}>{t("form.projectType")}</label>
-            <select id={id("type")} required value={values.projectType} onChange={(e) => set("projectType", e.target.value)} className={field} {...invalid("projectType", "type")}>
+            <select id={id("type")} required value={values.projectType} onChange={(e) => set("projectType", e.target.value)} className={f} {...invalid("projectType", "type")}>
               <option value="" disabled>{t("form.select")}</option>
               {projectTypes.map(({ label, service }) => (
                 <option key={label} value={label}>{t(`form.types.${service}`)}</option>
@@ -395,14 +416,15 @@ export function ContactForm({ variant = "general", source = "contacto", defaultP
             <FieldError id={id("type-err")} msg={errors.projectType} />
           </div>
         )}
+        {isQuick && budgetField}
 
-        <fieldset className="md:col-span-2">
-          <legend className={labelCls}>{t("form.methodLegend")}</legend>
+        <fieldset className={isQuick ? undefined : "md:col-span-2"}>
+          <legend className={labelCls}>{isQuick ? t("form.methodLegendShort") : t("form.methodLegend")}</legend>
           <div className="grid grid-cols-2 gap-3">
             {(locale === "en" ? (["email", "whatsapp"] as const) : (["whatsapp", "email"] as const)).map((m) => (
               <label
                 key={m}
-                className="flex cursor-pointer items-center justify-center gap-2 rounded-2xl border border-ink/12 bg-white/80 px-4 py-3.5 text-[0.95rem] font-medium text-ink transition-colors hover:border-ink/25 has-[:checked]:border-ink has-[:checked]:bg-ink has-[:checked]:text-white has-[:focus-visible]:ring-4 has-[:focus-visible]:ring-brand/25"
+                className={cn(isQuick ? "px-2 py-3" : "px-4 py-3.5", "flex cursor-pointer items-center justify-center gap-2 rounded-2xl border border-ink/12 bg-white/80 text-[0.95rem] font-medium text-ink transition-colors hover:border-ink/25 has-[:checked]:border-ink has-[:checked]:bg-ink has-[:checked]:text-white has-[:focus-visible]:ring-4 has-[:focus-visible]:ring-brand/25")}
               >
                 <input
                   id={id(`m-${m}`)}
@@ -415,7 +437,7 @@ export function ContactForm({ variant = "general", source = "contacto", defaultP
                 />
                 {m === "whatsapp" ? (
                   <>
-                    <Whatsapp width={18} height={18} /> WhatsApp
+                    <Whatsapp width={18} height={18} className="shrink-0" /> WhatsApp
                   </>
                 ) : (
                   "Email"
@@ -425,7 +447,7 @@ export function ContactForm({ variant = "general", source = "contacto", defaultP
           </div>
         </fieldset>
 
-        <div className="md:col-span-2">
+        <div className={isQuick ? undefined : "md:col-span-2"}>
           <label htmlFor={id("contact")} className={labelCls}>
             {values.method === "whatsapp" ? t("form.whatsappLabel") : t("form.emailLabel")}
           </label>
@@ -440,7 +462,7 @@ export function ContactForm({ variant = "general", source = "contacto", defaultP
               value={values.whatsapp}
               onChange={(e) => set("whatsapp", e.target.value)}
               placeholder={t("form.whatsappPlaceholder")}
-              className={field}
+              className={f}
               {...invalid("whatsapp", "contact")}
             />
           ) : (
@@ -456,7 +478,7 @@ export function ContactForm({ variant = "general", source = "contacto", defaultP
               value={values.email}
               onChange={(e) => set("email", e.target.value)}
               placeholder={t("form.emailPlaceholder")}
-              className={field}
+              className={f}
               {...invalid("email", "contact")}
             />
           )}
@@ -474,30 +496,13 @@ export function ContactForm({ variant = "general", source = "contacto", defaultP
             maxLength={LIMITS.messageMax}
             rows={3}
             placeholder={isProduct ? t("form.messagePlaceholderProduct") : t("form.messagePlaceholder")}
-            className={`${field} min-h-24 resize-y`}
+            className={`${f} min-h-24 resize-y`}
             {...invalid("message")}
           />
           <FieldError id={id("message-err")} msg={errors.message} />
         </div>
 
-        {!isProduct && (
-          <div className="md:col-span-2">
-            <label htmlFor={id("budget")} className={labelCls}>
-              {t("form.budget")} <span className="font-normal text-ink-faint">{t("form.optional")}</span>
-            </label>
-            <input
-              id={id("budget")}
-              type="text"
-              value={values.budget}
-              onChange={(e) => set("budget", e.target.value)}
-              maxLength={LIMITS.budgetMax}
-              placeholder={t("form.budgetPlaceholder")}
-              className={field}
-              {...invalid("budget")}
-            />
-            <FieldError id={id("budget-err")} msg={errors.budget} />
-          </div>
-        )}
+        {!isQuick && budgetField}
 
         <div className="md:col-span-2">
           <div className="flex flex-col gap-3 sm:flex-row">

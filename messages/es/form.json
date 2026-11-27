@@ -79,5 +79,7 @@
   },
   "honeypot": "No completar",
   "privacy": "Usaremos tus datos únicamente para responder tu consulta.",
-  "privacyLink": "Política de privacidad"
+  "privacyLink": "Política de privacidad",
+  "budgetPlaceholderShort": "Ej: USD 1.500 o ARS",
+  "methodLegendShort": "¿Cómo te contactamos?"
 }

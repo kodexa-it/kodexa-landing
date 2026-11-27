@@ -162,7 +162,7 @@ export function KodexaCore({ label, className }: { label: string; className?: st
               <circle cx="400" cy="400" r="92" fill="url(#kc-core)" />
               <ellipse cx="374" cy="362" rx="38" ry="22" fill="#ffffff" opacity="0.42" transform="rotate(-30 374 362)" filter="url(#kc-soft)" />
               <circle cx="400" cy="400" r="92" fill="none" stroke="#ffffff" strokeOpacity="0.55" strokeWidth="1.2" />
-              <svg x="368" y="368" width="64" height="64" viewBox="150 122 215 240" fill="#ffffff" stroke="#ffffff" strokeWidth="22" strokeLinejoin="round" aria-hidden="true">
+              <svg x="368" y="368" width="64" height="64" viewBox="150 122 215 240" fill="#101114" stroke="#101114" strokeWidth="22" strokeLinejoin="round" aria-hidden="true">
                 <path d="M171 146h66v96l-68 100h-2c-6 0-1-6-1-10Z" />
                 <path d="M252 238 334 148h12v90Z" />
                 <path d="M254 258 342 316v26h-88Z" />
