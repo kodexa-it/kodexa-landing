@@ -47,7 +47,7 @@ export function ArticleShare({ title, storyImage }: { title: string; storyImage:
               {t("share.igText")}
             </p>
             <div className="mt-5 flex flex-wrap gap-3">
-              <a href={storyImage} download className="inline-flex rounded-full bg-brand px-5 py-2.5 text-sm font-medium text-ink">{t("share.download")}</a>
+              <a href={storyImage} download className="inline-flex rounded-full bg-brand px-5 py-2.5 text-sm font-medium text-white">{t("share.download")}</a>
               <Button type="button" variant="secondary" className="!px-5 !py-2.5 text-sm" onClick={copy}>
                 {copied ? t("share.copied") : t("share.copyArticle")}
               </Button>

@@ -5,7 +5,7 @@ export async function DiscoveryBoard({ alt }: { alt: string }) {
   const { t } = await getT()
   const nodes = ["services", "plants", "docs", "news", "contact"] as const
   return (
-    <div role="img" aria-label={alt} className="relative flex w-full flex-col gap-5 overflow-hidden rounded-[1.5rem] border border-line bg-[linear-gradient(135deg,#e9e1da,#f0f1f3)] p-5 sm:block sm:aspect-[16/10] sm:gap-0 sm:p-0">
+    <div role="img" aria-label={alt} className="relative flex w-full flex-col gap-5 overflow-hidden rounded-[1.5rem] border border-line bg-[linear-gradient(135deg,#e9ecf4,#f7f7f5)] p-5 sm:block sm:aspect-[16/10] sm:gap-0 sm:p-0">
       {/* trama de escritorio */}
       <div aria-hidden="true" className="absolute inset-0 opacity-60 [background-image:linear-gradient(rgb(32_33_36/0.05)_1px,transparent_1px),linear-gradient(90deg,rgb(32_33_36/0.05)_1px,transparent_1px)] [background-size:28px_28px]" />
 
@@ -50,7 +50,7 @@ export async function DiscoveryBoard({ alt }: { alt: string }) {
 
       {/* notas adhesivas */}
       <div aria-hidden="true" className="grid grid-cols-3 gap-3 sm:contents">
-        <p className="relative rotate-2 bg-[#ffd9bd] p-2.5 text-[0.7rem] font-medium leading-snug shadow-md sm:absolute sm:bottom-[8%] sm:right-[30%] sm:w-[22%] sm:p-[1.8%] sm:text-[0.62rem] md:text-[0.75rem]">{t("caso.s1.board.note1")}</p>
+        <p className="relative rotate-2 bg-[#dfe6fb] p-2.5 text-[0.7rem] font-medium leading-snug shadow-md sm:absolute sm:bottom-[8%] sm:right-[30%] sm:w-[22%] sm:p-[1.8%] sm:text-[0.62rem] md:text-[0.75rem]">{t("caso.s1.board.note1")}</p>
         <p className="relative -rotate-2 bg-[#fff1a8] p-2.5 text-[0.7rem] font-medium leading-snug shadow-md sm:absolute sm:bottom-[10%] sm:right-[4%] sm:w-[22%] sm:p-[1.8%] sm:text-[0.62rem] md:text-[0.75rem]">{t("caso.s1.board.note2")}</p>
         <p className="relative rotate-1 bg-white p-2.5 text-[0.7rem] font-medium leading-snug shadow-md sm:absolute sm:bottom-[36%] sm:right-[10%] sm:w-[22%] sm:p-[1.8%] sm:text-[0.62rem] md:text-[0.75rem]">{t("caso.s1.board.note3")}</p>
       </div>

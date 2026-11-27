@@ -1,5 +1,5 @@
 {
-  "tagline": "Estudio digital de diseño y desarrollo. Diseñamos y desarrollamos soluciones para negocios.",
+  "tagline": "Diseñamos productos digitales, desarrollamos soluciones a medida y conectamos herramientas para negocios.",
   "instagramAria": "Instagram de Kodexa",
   "linkedinAria": "LinkedIn de Kodexa",
   "navAria": "Navegación del pie",
@@ -14,5 +14,7 @@
   "tag": "Diseño y desarrollo de soluciones digitales.",
   "privacy": "Política de privacidad",
   "cookies": "Política de cookies",
-  "legalAria": "Información legal"
+  "legalAria": "Información legal",
+  "productsTitle": "Productos",
+  "allProducts": "Todos los productos"
 }

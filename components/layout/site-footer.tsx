@@ -9,17 +9,17 @@ import { CookiePrefsButton } from "@/components/consent/cookie-banner"
 import { loadTracking } from "@/lib/content/site"
 import { EmailLink } from "@/components/ui/email-link"
 
-const linkCls = "text-ink-soft transition-colors hover:text-ink"
+const linkCls = "text-ink-soft transition-colors hover:text-brand-ink"
 const socialCls =
-  "grid h-10 w-10 place-items-center rounded-full border border-line text-ink transition-colors hover:bg-ink hover:text-white"
+  "grid h-10 w-10 place-items-center rounded-full border border-line text-ink transition-colors hover:border-brand hover:bg-brand hover:text-white"
 
 export async function SiteFooter() {
   const { locale, t } = await getT()
-  const { services } = getContent(locale)
+  const { services, productList } = getContent(locale)
   return (
-    <footer className="relative border-t border-line bg-mist/60">
+    <footer className="relative border-t border-line bg-paper">
       <div className="wrap py-16">
-        <div className="grid gap-12 md:grid-cols-[1.4fr_1fr_1fr_1fr]">
+        <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-[1.35fr_0.8fr_0.8fr_1.1fr_1.1fr]">
           <div>
             <Logo />
             <p className="mt-5 max-w-xs text-[0.95rem] text-ink-soft">
@@ -43,6 +43,16 @@ export async function SiteFooter() {
                 <li key={i.href}><Link className={linkCls} href={i.href}>{t(`common.nav.${i.key}`)}</Link></li>
               ))}
               <li><Link className={linkCls} href="/contacto">{t("common.contact")}</Link></li>
+            </ul>
+          </nav>
+
+          <nav aria-label={t("footer.productsTitle")}>
+            <p className="t-label text-ink-faint">{t("footer.productsTitle")}</p>
+            <ul className="mt-5 space-y-3 text-[0.95rem]">
+              {productList.map((p) => (
+                <li key={p.slug}><Link className={linkCls} href={`/productos/${p.slug}`}>{p.name}</Link></li>
+              ))}
+              <li><Link className={linkCls} href="/productos">{t("footer.allProducts")}</Link></li>
             </ul>
           </nav>
 

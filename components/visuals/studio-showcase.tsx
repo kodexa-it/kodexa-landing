@@ -29,7 +29,7 @@ export function StudioShowcase({ maxHeight }: { maxHeight?: string }) {
           <div className="absolute left-[250px] top-[-150px] h-[460px] w-[460px]">
             <LiquidOrb className="h-full w-full" />
           </div>
-          <div className="absolute left-[420px] top-[200px] h-[320px] w-[360px] rounded-full bg-[radial-gradient(closest-side,rgb(124_92_255/0.14),transparent)] blur-2xl" />
+          <div className="absolute left-[420px] top-[200px] h-[320px] w-[360px] rounded-full bg-[radial-gradient(closest-side,rgb(100_133_242/0.14),transparent)] blur-2xl" />
 
           <Laptop>
             <div key={k} className="absolute inset-0">
@@ -146,7 +146,7 @@ function OpsDashboard() {
       <BrowserBar url="gestion.tuempresa.com" />
       <div className="eco-in mt-[30px] flex w-[118px] shrink-0 flex-col gap-1 bg-ink px-3 py-3 text-white" style={d(0)}>
         <div className="mb-2 flex items-center gap-1.5">
-          <span className="grid h-4 w-4 place-items-center rounded bg-brand text-[0.4rem] font-bold text-ink">TE</span>
+          <span className="grid h-4 w-4 place-items-center rounded bg-brand text-[0.4rem] font-bold text-white">TE</span>
           <span className="text-[0.62rem] font-semibold">{o("brand")}</span>
         </div>
         {t.raw<string[]>("visuals.ops.menu").map((m, i) => (
@@ -197,12 +197,12 @@ function OpsDashboard() {
           <svg viewBox="0 0 300 70" className="mt-1 h-[58px] w-full" preserveAspectRatio="none">
             <defs>
               <linearGradient id="opsfill" x1="0" x2="0" y1="0" y2="1">
-                <stop offset="0" stopColor="#fb6e1a" stopOpacity="0.28" />
-                <stop offset="1" stopColor="#fb6e1a" stopOpacity="0" />
+                <stop offset="0" stopColor="#315fe8" stopOpacity="0.28" />
+                <stop offset="1" stopColor="#315fe8" stopOpacity="0" />
               </linearGradient>
             </defs>
             <path className="eco-in" style={d(1200)} d="M0 52 C30 48 45 30 75 34 S120 50 150 38 S200 12 225 20 S270 30 300 10 L300 70 L0 70Z" fill="url(#opsfill)" />
-            <path className="eco-draw" pathLength={1} d="M0 52 C30 48 45 30 75 34 S120 50 150 38 S200 12 225 20 S270 30 300 10" fill="none" stroke="#fb6e1a" strokeWidth="2.2" strokeLinecap="round" />
+            <path className="eco-draw" pathLength={1} d="M0 52 C30 48 45 30 75 34 S120 50 150 38 S200 12 225 20 S270 30 300 10" fill="none" stroke="#315fe8" strokeWidth="2.2" strokeLinecap="round" />
           </svg>
         </div>
 
@@ -262,7 +262,7 @@ function OpsMobile() {
       </div>
 
       <div className="flex flex-1 flex-col gap-1.5 px-3">
-        <div className="eco-in relative rounded-xl border border-brand/40 bg-white p-2.5 shadow-[0_10px_18px_-12px_rgb(251_110_26/0.6)]" style={d(200)}>
+        <div className="eco-in relative rounded-xl border border-brand/40 bg-white p-2.5 shadow-[0_10px_18px_-12px_rgb(49_95_232/0.6)]" style={d(200)}>
           <div className="flex items-center justify-between">
             <span className="font-mono text-[0.5rem] text-ink-faint">#1048</span>
             <span className="relative h-[14px] w-[56px]">

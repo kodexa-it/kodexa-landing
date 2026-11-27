@@ -15,8 +15,8 @@ export function CaseCover({ label }: { label: string }) {
       </defs>
       <rect width="640" height="420" fill="url(#cv-sky)" />
       <rect width="640" height="420" fill="url(#cv-grid)" />
-      <circle cx="520" cy="118" r="64" fill="#ffb98f" opacity="0.7" />
-      <circle cx="520" cy="118" r="38" fill="#fb6e1a" opacity="0.9" />
+      <circle cx="520" cy="118" r="64" fill="#6485f2" opacity="0.7" />
+      <circle cx="520" cy="118" r="38" fill="#315fe8" opacity="0.9" />
       {/* edificios lejanos */}
       <g fill="#202124" opacity="0.1">
         <rect x="20" y="236" width="70" height="104" />
@@ -27,9 +27,9 @@ export function CaseCover({ label }: { label: string }) {
       {/* chimeneas y vapor */}
       <g fill="#202124">
         <rect x="116" y="130" width="24" height="120" rx="2" />
-        <rect x="116" y="130" width="24" height="10" fill="#fb6e1a" />
+        <rect x="116" y="130" width="24" height="10" fill="#315fe8" />
         <rect x="160" y="158" width="20" height="92" rx="2" />
-        <rect x="160" y="158" width="20" height="8" fill="#fb6e1a" />
+        <rect x="160" y="158" width="20" height="8" fill="#315fe8" />
       </g>
       <g fill="#ffffff" opacity="0.9">
         <circle cx="130" cy="112" r="14" />
@@ -40,7 +40,7 @@ export function CaseCover({ label }: { label: string }) {
       </g>
       {/* nave principal con techo en sierra */}
       <path d="M70 340V228l50 24v-24l50 24v-24l50 24v-24l50 24v-24l40 20v116Z" fill="#202124" />
-      <g fill="#fb6e1a">
+      <g fill="#315fe8">
         <rect x="96" y="276" width="34" height="64" rx="2" opacity="0.95" />
       </g>
       <g fill="#ffffff" opacity="0.85">
@@ -51,18 +51,18 @@ export function CaseCover({ label }: { label: string }) {
       </g>
       {/* cinta transportadora */}
       <path d="M318 300 392 226" stroke="#202124" strokeWidth="8" strokeLinecap="round" />
-      <path d="M318 300 392 226" stroke="#fb6e1a" strokeWidth="2" strokeDasharray="6 8" strokeLinecap="round" />
+      <path d="M318 300 392 226" stroke="#315fe8" strokeWidth="2" strokeDasharray="6 8" strokeLinecap="round" />
       {/* silos */}
       <g>
         <rect x="372" y="196" width="64" height="144" fill="#3a3d42" />
         <ellipse cx="404" cy="196" rx="32" ry="10" fill="#55585d" />
-        <rect x="372" y="236" width="64" height="6" fill="#fb6e1a" opacity="0.9" />
+        <rect x="372" y="236" width="64" height="6" fill="#315fe8" opacity="0.9" />
         <rect x="448" y="236" width="46" height="104" fill="#3a3d42" />
         <ellipse cx="471" cy="236" rx="23" ry="8" fill="#55585d" />
       </g>
       {/* camión */}
       <g>
-        <rect x="486" y="296" width="96" height="42" rx="4" fill="#fb6e1a" />
+        <rect x="486" y="296" width="96" height="42" rx="4" fill="#315fe8" />
         <path d="M582 304h26l16 18v16h-42Z" fill="#202124" />
         <rect x="596" y="310" width="14" height="10" rx="1" fill="#ffffff" opacity="0.85" />
         <circle cx="510" cy="340" r="12" fill="#202124" />
@@ -74,7 +74,7 @@ export function CaseCover({ label }: { label: string }) {
       <rect y="348" width="640" height="72" fill="#202124" opacity="0.06" />
       <path d="M0 384H640" stroke="#202124" strokeOpacity="0.25" strokeDasharray="22 16" strokeWidth="2" />
       {/* flecha circular (ciclo) */}
-      <g fill="none" stroke="#fb6e1a" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" opacity="0.95">
+      <g fill="none" stroke="#315fe8" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" opacity="0.95">
         <path d="M60 96a30 30 0 0 1 50-18" />
         <path d="M110 66v14H96" />
         <path d="M100 126a30 30 0 0 1-50-16" />
@@ -83,13 +83,13 @@ export function CaseCover({ label }: { label: string }) {
       {/* tarjeta de interfaz flotante */}
       <g transform="translate(300 52)">
         <rect width="150" height="96" rx="10" fill="#ffffff" stroke="#202124" strokeOpacity="0.12" />
-        <circle cx="14" cy="14" r="3.5" fill="#fb6e1a" />
+        <circle cx="14" cy="14" r="3.5" fill="#315fe8" />
         <circle cx="26" cy="14" r="3.5" fill="#202124" opacity="0.2" />
         <circle cx="38" cy="14" r="3.5" fill="#202124" opacity="0.2" />
         <rect x="14" y="30" width="86" height="9" rx="3" fill="#202124" />
         <rect x="14" y="46" width="120" height="5" rx="2.5" fill="#202124" opacity="0.2" />
         <rect x="14" y="56" width="100" height="5" rx="2.5" fill="#202124" opacity="0.2" />
-        <rect x="14" y="70" width="44" height="14" rx="7" fill="#fb6e1a" />
+        <rect x="14" y="70" width="44" height="14" rx="7" fill="#315fe8" />
       </g>
     </svg>
   )

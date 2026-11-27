@@ -1,6 +1,6 @@
 import type { Metadata } from "next"
 import { Hero } from "@/components/sections/hero"
-import { FeaturedProjects, HomeContact, MethodSection, ProductsEcosystem, ResourcesTeaser, ServicesOverview, StudioIntro } from "@/components/sections/home-sections"
+import { EcosystemSection, FinalContact, ProcessSection, ProductsShowcase, ProjectsEditorial, ResourcesSection, SolutionsSection } from "@/components/sections/home-v2"
 
 import { pageMetadata } from "@/lib/seo"
 import { getT } from "@/lib/i18n/server"
@@ -18,20 +18,20 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 /**
- * Recorrido comercial: propuesta → servicios → trabajos → proceso y diferenciales → productos → recursos → contacto.
- * El contacto final es un solo bloque (formulario + WhatsApp); no se repite con otra banda de CTA.
+ * Recorrido: propuesta → productos propios → desarrollo y soluciones → ecosistema →
+ * proyectos → cómo trabajamos → recursos → cierre con contacto (formulario + WhatsApp).
  */
 export default function HomePage() {
   return (
     <>
       <Hero />
-      <ServicesOverview />
-      <FeaturedProjects />
-      <MethodSection />
-      <StudioIntro />
-      <ProductsEcosystem />
-      <ResourcesTeaser />
-      <HomeContact />
+      <ProductsShowcase />
+      <SolutionsSection />
+      <EcosystemSection />
+      <ProjectsEditorial />
+      <ProcessSection />
+      <ResourcesSection />
+      <FinalContact />
     </>
   )
 }

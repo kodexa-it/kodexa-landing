@@ -69,6 +69,13 @@ export const productsEn: Record<Product["slug"], Product> = {
     slug: "nodo",
     name: "Nodo",
     badge: "ND",
+    logo: "/brand/nodo-mark.svg",
+    site: {
+      url: "https://nodo.kodexa.ar/",
+      label: "nodo.kodexa.ar",
+      image: "/images/nodo.webp",
+      imageAlt: "Home page of nodo.kodexa.ar, Kodexa's CRM",
+    },
     tagline: "Your CRM.",
     summary:
       "Organize your customers, leads and opportunities in one place, with follow-ups and tasks so no inquiry goes unanswered.",

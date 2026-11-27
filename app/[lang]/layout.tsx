@@ -17,24 +17,22 @@ import { getT } from "@/lib/i18n/server"
 import { knownSlugs } from "@/lib/content"
 import "../globals.css"
 
-// IBM Plex alojada en el proyecto (OFL, ver app/fonts/OFL-LICENSE.txt):
+// Tipografías alojadas en el proyecto (OFL, ver app/fonts/OFL-LICENSE.txt):
 // el build no depende de descargar Google Fonts, que fallaba en Netlify.
-const plexSans = localFont({
-  src: [
-    { path: "../fonts/ibm-plex-sans-latin-300-normal.woff2", weight: "300", style: "normal" },
-    { path: "../fonts/ibm-plex-sans-latin-400-normal.woff2", weight: "400", style: "normal" },
-    { path: "../fonts/ibm-plex-sans-latin-500-normal.woff2", weight: "500", style: "normal" },
-    { path: "../fonts/ibm-plex-sans-latin-600-normal.woff2", weight: "600", style: "normal" },
-  ],
-  variable: "--font-plex-sans",
+// Geist para texto, Geist Mono para etiquetas y Manrope para titulares (misma familia visual que Nodo).
+const geist = localFont({
+  src: [{ path: "../fonts/geist-latin-var.woff2", weight: "100 900", style: "normal" }],
+  variable: "--font-geist",
   display: "swap",
 })
-const plexMono = localFont({
-  src: [
-    { path: "../fonts/ibm-plex-mono-latin-400-normal.woff2", weight: "400", style: "normal" },
-    { path: "../fonts/ibm-plex-mono-latin-500-normal.woff2", weight: "500", style: "normal" },
-  ],
-  variable: "--font-plex-mono",
+const geistMono = localFont({
+  src: [{ path: "../fonts/geist-mono-latin-var.woff2", weight: "100 900", style: "normal" }],
+  variable: "--font-geist-mono",
+  display: "swap",
+})
+const manrope = localFont({
+  src: [{ path: "../fonts/manrope-latin-var.woff2", weight: "200 800", style: "normal" }],
+  variable: "--font-manrope",
   display: "swap",
 })
 
@@ -66,14 +64,14 @@ export function generateStaticParams() {
 }
 
 export const viewport: Viewport = {
-  themeColor: "#fafaf8",
+  themeColor: "#f7f7f5",
   colorScheme: "light",
 }
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
   const { locale, t } = await getT()
   return (
-    <html lang={localeMeta[locale].htmlLang} className={`${plexSans.variable} ${plexMono.variable}`}>
+    <html lang={localeMeta[locale].htmlLang} className={`${geist.variable} ${geistMono.variable} ${manrope.variable}`}>
       <head>
         {loadTracking && (
           <>

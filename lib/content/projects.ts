@@ -93,6 +93,6 @@ export const projects: Project[] = [
   },
 ]
 
-export const featuredSlugs = ["waste-treatment", "mega-promociones", "bigsur-energy", "peabody-argentina"]
+export const featuredSlugs = ["waste-treatment", "mega-promociones", "bigsur-energy", "freschi"]
 
 export const getProject = (slug: string) => projects.find((p) => p.slug === slug)

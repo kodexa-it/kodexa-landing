@@ -93,7 +93,7 @@ export async function ServicesOverview() {
   const serviceFamilies = t.raw<Card[]>("home.services.families")
   return (
     <Section id="servicios" labelledBy="services-title" className="scroll-mt-24 overflow-hidden">
-      <div aria-hidden="true" className="absolute inset-x-0 top-1/4 -z-10 mx-auto h-96 max-w-4xl rounded-full bg-[radial-gradient(closest-side,rgb(251_110_26/0.16),transparent)] blur-2xl" />
+      <div aria-hidden="true" className="absolute inset-x-0 top-1/4 -z-10 mx-auto h-96 max-w-4xl rounded-full bg-[radial-gradient(closest-side,rgb(49_95_232/0.16),transparent)] blur-2xl" />
       <div className="wrap">
         <SectionHeader
           eyebrow={t("home.services.eyebrow")}
@@ -160,7 +160,7 @@ export async function ProductsEcosystem() {
   return (
     <Section labelledBy="products-title" className="on-dark overflow-hidden bg-ink text-white">
       <div aria-hidden="true" className="absolute -right-24 top-0 h-[32rem] w-[32rem] rounded-full bg-brand/25 blur-[120px]" />
-      <div aria-hidden="true" className="absolute -left-24 top-1/3 h-96 w-96 rounded-full bg-[#7c5cff]/15 blur-[110px]" />
+      <div aria-hidden="true" className="absolute -left-24 top-1/3 h-96 w-96 rounded-full bg-[#6485f2]/15 blur-[110px]" />
       <div className="wrap relative">
         <SectionHeader
           onDark
@@ -328,7 +328,7 @@ export async function CtaBand({
       aria-labelledby={`${id}-title`}
       className={`${dark ? "on-dark bg-ink text-white" : "bg-paper text-ink"} relative overflow-hidden py-24 md:py-32`}
     >
-      <div aria-hidden="true" className={`drift absolute left-1/2 top-1/2 h-[34rem] w-[34rem] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgb(251_110_26/0.55),transparent_65%)] blur-2xl ${dark ? "" : "opacity-40"}`} />
+      <div aria-hidden="true" className={`drift absolute left-1/2 top-1/2 h-[34rem] w-[34rem] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgb(49_95_232/0.55),transparent_65%)] blur-2xl ${dark ? "" : "opacity-40"}`} />
       <div className="wrap relative">
         <div className={`${dark ? "glass-dark" : "glass"} mx-auto max-w-4xl px-6 py-14 text-center md:px-16 md:py-20`}>
           <Eyebrow onDark={dark} className="justify-center">{t("home.cta.eyebrow")}</Eyebrow>
@@ -353,8 +353,8 @@ export async function HomeContact() {
   const { t } = await getT()
   return (
     <section id="contact" aria-labelledby="home-contact-title" className="on-dark relative overflow-hidden bg-ink py-20 text-white md:py-28">
-      <div aria-hidden="true" className="drift absolute -left-24 top-1/3 h-[30rem] w-[30rem] rounded-full bg-[radial-gradient(circle,rgb(251_110_26/0.45),transparent_65%)] blur-2xl" />
-      <div aria-hidden="true" className="absolute -right-24 bottom-0 h-80 w-80 rounded-full bg-[#7c5cff]/15 blur-[110px]" />
+      <div aria-hidden="true" className="drift absolute -left-24 top-1/3 h-[30rem] w-[30rem] rounded-full bg-[radial-gradient(circle,rgb(49_95_232/0.45),transparent_65%)] blur-2xl" />
+      <div aria-hidden="true" className="absolute -right-24 bottom-0 h-80 w-80 rounded-full bg-[#6485f2]/15 blur-[110px]" />
       <div className="wrap relative grid items-center gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
         <div>
           <Eyebrow onDark>{t("home.contact.eyebrow")}</Eyebrow>

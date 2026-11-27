@@ -106,6 +106,13 @@ export const products: Record<Product["slug"], Product> = {
     slug: "nodo",
     name: "Nodo",
     badge: "ND",
+    logo: "/brand/nodo-mark.svg",
+    site: {
+      url: "https://nodo.kodexa.ar/",
+      label: "nodo.kodexa.ar",
+      image: "/images/nodo.webp",
+      imageAlt: "Inicio de nodo.kodexa.ar, el CRM de Kodexa",
+    },
     tagline: "Tu CRM.",
     summary:
       "Organizá tus clientes, leads y oportunidades en un solo lugar, con seguimiento y tareas para que ninguna consulta quede sin respuesta.",

@@ -27,7 +27,7 @@ export async function ProjectCard({ project, priority, className }: { project: P
             className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
           />
         ) : (
-          <div className="absolute inset-0 grid place-items-center bg-[radial-gradient(circle_at_80%_10%,rgb(251_110_26/0.22),transparent_55%),linear-gradient(160deg,#f6f1ec,#e9e1da)]">
+          <div className="absolute inset-0 grid place-items-center bg-[radial-gradient(circle_at_80%_10%,rgb(49_95_232/0.22),transparent_55%),linear-gradient(160deg,#f7f7f5,#e9ecf4)]">
             <span aria-hidden="true" className="text-[clamp(4rem,10vw,7rem)] font-medium leading-none tracking-[-0.05em] text-ink/85">
               {mark}
             </span>

@@ -38,7 +38,7 @@ export function EcosystemShowcase({
               <LiquidOrb className="h-full w-full" />
             </div>
           )}
-          <div className="absolute left-[420px] top-[200px] h-[320px] w-[360px] rounded-full bg-[radial-gradient(closest-side,rgb(124_92_255/0.18),transparent)] blur-2xl" />
+          <div className="absolute left-[420px] top-[200px] h-[320px] w-[360px] rounded-full bg-[radial-gradient(closest-side,rgb(100_133_242/0.18),transparent)] blur-2xl" />
 
           <Laptop>
             <div key={k} className="absolute inset-0">
@@ -72,7 +72,7 @@ function SiteScreen() {
       <BrowserBar url="clubnorte.com" dark />
       {/* nav */}
       <div className="absolute left-[26px] right-[70px] top-[46px] flex items-center">
-        <span className="grid h-[22px] w-[22px] place-items-center rounded-full bg-[#c6f432] text-[0.5rem] font-bold text-[#0d2238]">CN</span>
+        <span className="grid h-[22px] w-[22px] place-items-center rounded-full bg-[#315fe8] text-[0.5rem] font-bold text-[#0d2238]">CN</span>
         <span className="ml-2 text-[0.72rem] font-semibold tracking-[-0.01em]">Club Norte</span>
         <span className="ml-auto flex gap-4 text-[0.6rem] text-white/60">
           {t.raw<string[]>("visuals.eco.site.nav").map((n) => (
@@ -83,12 +83,12 @@ function SiteScreen() {
 
       {/* texto */}
       <div className="eco-in absolute left-[26px] top-[96px] w-[262px]" style={d(150)}>
-        <p className="font-mono text-[0.5rem] tracking-[0.18em] text-[#c6f432]">{site("eyebrow")}</p>
+        <p className="font-mono text-[0.5rem] tracking-[0.18em] text-[#315fe8]">{site("eyebrow")}</p>
         <p className="mt-2 text-[1.55rem] font-medium leading-[1.05] tracking-[-0.03em]">{site("title")}</p>
         <p className="mt-2.5 text-[0.62rem] leading-[1.5] text-white/60">{site("text")}</p>
       </div>
       <div className="eco-in absolute left-[26px] top-[228px]" style={d(300)}>
-        <span className="eco-press relative flex h-[30px] w-[164px] items-center justify-center gap-1.5 rounded-full bg-[#c6f432] text-[0.62rem] font-semibold text-[#0d2238]">
+        <span className="eco-press relative flex h-[30px] w-[164px] items-center justify-center gap-1.5 rounded-full bg-[#315fe8] text-[0.62rem] font-semibold text-[#0d2238]">
           <WaIcon className="h-3 w-3" /> {site("button")}
           <span className="eco-ripple absolute inset-0 rounded-full" />
         </span>
@@ -103,7 +103,7 @@ function SiteScreen() {
           <div className="absolute inset-y-[14px] left-[30%] w-[2px] bg-white/60" />
           <div className="absolute inset-y-[14px] right-[30%] w-[2px] bg-white/60" />
         </div>
-        <span className="eco-ball absolute left-[62%] top-[34%] h-[13px] w-[13px] rounded-full bg-[radial-gradient(circle_at_35%_30%,#f4ff9a,#c6f432_60%,#8db515)] shadow-[0_8px_8px_-2px_rgb(0_0_0/0.35)]" />
+        <span className="eco-ball absolute left-[62%] top-[34%] h-[13px] w-[13px] rounded-full bg-[radial-gradient(circle_at_35%_30%,#a9bdf8,#315fe8_60%,#2447bd)] shadow-[0_8px_8px_-2px_rgb(0_0_0/0.35)]" />
       </div>
 
       {/* tarjetas */}
@@ -234,7 +234,7 @@ function NodoBoard() {
               )}
             </div>
             {ci === 0 && (
-              <div className="eco-drop relative rounded-lg border border-brand/40 bg-white p-2 shadow-[0_14px_24px_-12px_rgb(251_110_26/0.6)]" style={d(700)}>
+              <div className="eco-drop relative rounded-lg border border-brand/40 bg-white p-2 shadow-[0_14px_24px_-12px_rgb(49_95_232/0.6)]" style={d(700)}>
                 <p className="text-[0.6rem] font-semibold">Martín G.</p>
                 <p className="text-[0.52rem] text-ink-soft">{t("visuals.eco.board.leadDetail")}</p>
                 <span className="mt-1.5 inline-flex items-center gap-1 whitespace-nowrap rounded-full bg-[#22b394]/12 px-1.5 py-0.5 text-[0.46rem] font-medium text-[#137a63]">
@@ -278,7 +278,7 @@ export function Chat({ step }: { step: number }) {
       {/* header */}
       <div className="flex items-center gap-2 bg-white/90 px-3 pb-2 pt-[38px] shadow-[0_1px_0_rgb(32_33_36/0.06)]">
         <span className="text-[0.8rem] text-[#2f5be0]">‹</span>
-        <span className="grid h-7 w-7 place-items-center rounded-full bg-[#0d2238] text-[0.5rem] font-bold text-[#c6f432]">CN</span>
+        <span className="grid h-7 w-7 place-items-center rounded-full bg-[#0d2238] text-[0.5rem] font-bold text-[#315fe8]">CN</span>
         <span className="leading-tight">
           <span className="block text-[0.64rem] font-semibold text-ink">Club Norte</span>
           <span className="flex items-center gap-1 text-[0.5rem] text-[#137a63]">

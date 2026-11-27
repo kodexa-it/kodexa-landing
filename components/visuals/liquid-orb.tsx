@@ -233,8 +233,8 @@ export function LiquidOrb({ className, pointer }: { className?: string; pointer?
       <div
         className={cn(
           "absolute inset-[17%] rounded-full transition-opacity duration-700",
-          "bg-[radial-gradient(circle_at_34%_28%,#fff6ee_0%,#ffb98f_18%,#fb6e1a_48%,#c8325f_78%,#3b1440_100%)]",
-          "shadow-[0_0_80px_10px_rgb(251_110_26/0.35)]",
+          "bg-[radial-gradient(circle_at_34%_28%,#fff6ee_0%,#ffb98f_18%,#315fe8_48%,#c8325f_78%,#3b1440_100%)]",
+          "shadow-[0_0_80px_10px_rgb(49_95_232/0.35)]",
           ready ? "opacity-0" : "opacity-100",
         )}
       />

@@ -9,8 +9,8 @@ export default function manifest(): MetadataRoute.Manifest {
     description: "Estudio digital de diseño y desarrollo.",
     start_url: "/",
     display: "browser",
-    background_color: "#fafaf8",
-    theme_color: "#fafaf8",
+    background_color: "#f7f7f5",
+    theme_color: "#f7f7f5",
     icons: [{ src: "/favicon.png", sizes: "512x512", type: "image/png" }],
   }
 }

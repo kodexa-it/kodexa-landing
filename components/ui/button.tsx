@@ -9,11 +9,11 @@ import { trackWhatsappClick, type WhatsappCta } from "@/lib/whatsapp"
 type Variant = "primary" | "secondary" | "ghost" | "onDark"
 
 const variants: Record<Variant, string> = {
-  // Naranja de marca con texto grafito: contraste ≥ 6:1 (el blanco sobre naranja no alcanza).
+  // Cobalto con texto blanco: contraste ≈ 4.9:1.
   primary:
-    "bg-brand text-ink shadow-[0_1px_0_rgb(255_255_255/0.45)_inset,0_12px_28px_-10px_rgb(251_110_26/0.7)] hover:bg-[#ff7f33] hover:shadow-[0_1px_0_rgb(255_255_255/0.45)_inset,0_18px_34px_-10px_rgb(251_110_26/0.8)]",
+    "bg-brand text-white shadow-[var(--shadow-brand)] hover:bg-brand-ink",
   secondary:
-    "bg-white/60 text-ink border border-ink/12 backdrop-blur-md hover:bg-white hover:border-ink/25",
+    "bg-white/70 text-ink border border-ink/12 backdrop-blur-md hover:bg-white hover:border-brand/40",
   ghost: "text-ink hover:bg-ink/5",
   onDark: "bg-white/10 text-white border border-white/20 backdrop-blur-md hover:bg-white/18",
 }

@@ -54,15 +54,15 @@ export function HeroVisual() {
     >
       {/* aurora detrás del orbe */}
       <div className="aurora absolute left-[6%] top-[10%] h-[70%] w-[70%] rounded-full bg-[radial-gradient(circle,rgb(226_69_107/0.30),transparent_65%)] blur-2xl" />
-      <div className="aurora absolute right-[0%] bottom-[8%] h-[58%] w-[58%] rounded-full bg-[radial-gradient(circle,rgb(124_92_255/0.18),transparent_65%)] blur-2xl" style={{ animationDelay: "-7s" }} />
+      <div className="aurora absolute right-[0%] bottom-[8%] h-[58%] w-[58%] rounded-full bg-[radial-gradient(circle,rgb(100_133_242/0.18),transparent_65%)] blur-2xl" style={{ animationDelay: "-7s" }} />
 
       {/* órbitas */}
       <div className="absolute inset-[4%]" style={par(-6)}>
         <div className="orbit absolute inset-0 rounded-full border border-ink/[0.07]">
-          <span className="absolute left-1/2 top-0 h-2 w-2 -translate-x-1/2 -translate-y-1/2 rounded-full bg-brand shadow-[0_0_14px_3px_rgb(251_110_26/0.55)]" />
+          <span className="absolute left-1/2 top-0 h-2 w-2 -translate-x-1/2 -translate-y-1/2 rounded-full bg-brand shadow-[0_0_14px_3px_rgb(49_95_232/0.55)]" />
         </div>
         <div className="orbit-rev absolute inset-[9%] rounded-full border border-dashed border-ink/[0.08]">
-          <span className="absolute bottom-[14%] left-[6%] h-1.5 w-1.5 rounded-full bg-[#7c5cff] shadow-[0_0_12px_3px_rgb(124_92_255/0.5)]" />
+          <span className="absolute bottom-[14%] left-[6%] h-1.5 w-1.5 rounded-full bg-[#6485f2] shadow-[0_0_12px_3px_rgb(100_133_242/0.5)]" />
         </div>
       </div>
 

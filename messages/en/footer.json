@@ -1,5 +1,5 @@
 {
-  "tagline": "Web studio for design and development. We design and build digital solutions for businesses.",
+  "tagline": "We design digital products, build custom solutions and connect tools for businesses.",
   "instagramAria": "Kodexa on Instagram",
   "linkedinAria": "Kodexa on LinkedIn",
   "navAria": "Footer navigation",
@@ -14,5 +14,7 @@
   "tag": "Design and development of digital solutions.",
   "privacy": "Privacy policy",
   "cookies": "Cookie policy",
-  "legalAria": "Legal information"
+  "legalAria": "Legal information",
+  "productsTitle": "Products",
+  "allProducts": "All products"
 }

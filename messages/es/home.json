@@ -1,6 +1,6 @@
 {
   "hero": {
-    "eyebrow": "Estudio digital de diseño y desarrollo",
+    "eyebrow": "Productos · Desarrollo · Integraciones",
     "titleBefore": "Diseño y desarrollo web a medida para",
     "titleHighlight": "hacer crecer",
     "titleAfter": "tu negocio",
@@ -9,7 +9,30 @@
     "primaryMessage": "Hola Kodexa! Quiero conversar sobre mi proyecto.",
     "secondary": "Ver nuestros servicios",
     "trust": "Trato directo con quien diseña y desarrolla · Atención personalizada",
-    "subtitle": "Soluciones digitales para hacer crecer tu negocio."
+    "subtitle": "Soluciones digitales para hacer crecer tu negocio.",
+    "line1": "Creamos tecnología para",
+    "highlight": "conectar",
+    "after": "tu negocio.",
+    "lead2": "Diseñamos productos digitales, desarrollamos soluciones a medida y conectamos herramientas para transformar la forma en que trabajan los negocios.",
+    "explore": "Conocé lo que hacemos",
+    "talk": "Conversemos",
+    "talkMessage": "Hola Kodexa! Quiero conversar sobre mi negocio.",
+    "indexLabel": "Lo que hacemos",
+    "index": [
+      {
+        "label": "Productos digitales",
+        "href": "#productos"
+      },
+      {
+        "label": "Desarrollo a medida",
+        "href": "#soluciones"
+      },
+      {
+        "label": "Integraciones y ecosistemas",
+        "href": "#ecosistema"
+      }
+    ],
+    "visualLabel": "Composición abstracta: un núcleo con conexiones hacia Nodo, Nexo, web, APIs, datos e infraestructura."
   },
   "studio": {
     "eyebrow": "El estudio",
@@ -132,5 +155,177 @@
     "lead": "Notas sobre decisiones reales de producto y desarrollo, y casos de trabajo en curso.",
     "read": "Leer artículo",
     "all": "Ver todos los recursos"
+  },
+  "products": {
+    "eyebrow": "Productos digitales",
+    "title": "Productos que resuelven",
+    "titleAccent": "problemas reales.",
+    "lead": "Desarrollamos herramientas propias para simplificar procesos, organizar negocios y mejorar la relación con los clientes.",
+    "nodo": {
+      "name": "Nodo CRM",
+      "kicker": "Gestión comercial",
+      "desc": "Centralizá clientes, leads, oportunidades y actividades en un solo lugar.",
+      "benefits": [
+        "Leads, contactos y oportunidades ordenados por etapa",
+        "Tareas y seguimiento para cada vendedor",
+        "Roles para tu equipo y datos aislados por empresa",
+        "Las consultas de Nexo entran solas como leads"
+      ],
+      "cta": "Conocé Nodo",
+      "imageAlt": "Inicio de nodo.kodexa.ar, el CRM de Kodexa"
+    },
+    "nexo": {
+      "name": "Nexo",
+      "kicker": "Asistente digital",
+      "desc": "Una nueva forma de conectar tu negocio con sus clientes y automatizar su operación.",
+      "benefits": [
+        "Atiende por WhatsApp con la información real de tu negocio",
+        "Agenda turnos según tu disponibilidad",
+        "Podés pausarlo y tomar el control cuando quieras"
+      ],
+      "cta": "Conocé Nexo"
+    },
+    "visit": "Visitar sitio",
+    "note": "Los productos propios se usan tal como están, con planes y configuración. Si necesitás algo construido desde cero, ese es el trabajo de desarrollo a medida."
+  },
+  "solutions": {
+    "eyebrow": "Desarrollo y soluciones",
+    "title": "Diseñamos y construimos lo que",
+    "titleAccent": "tu negocio necesita.",
+    "lead": "Desde una presencia digital hasta una plataforma completa. Desarrollamos soluciones adaptadas a cada proyecto, sin limitar las posibilidades a una plantilla.",
+    "more": "Ver servicio",
+    "consult": "Consultar por mi proyecto",
+    "whatsappMessage": "Hola Kodexa! Quiero consultar por un proyecto para mi negocio.",
+    "all": "Ver todos los servicios",
+    "areas": [
+      {
+        "title": "Presencia digital",
+        "items": [
+          "Sitios institucionales",
+          "Landing pages",
+          "Catálogos digitales",
+          "Tiendas online"
+        ],
+        "detail": "Sitios diseñados a medida, rápidos y preparados para SEO, pensados para que te encuentren y te consulten.",
+        "href": "/servicios/desarrollo-web",
+        "slug": "desarrollo-web"
+      },
+      {
+        "title": "Sistemas y plataformas",
+        "items": [
+          "Sistemas administrativos",
+          "Plataformas web",
+          "Aplicaciones personalizadas",
+          "MVP y nuevos productos digitales"
+        ],
+        "detail": "Aplicaciones con usuarios, roles y lógica propia, construidas sobre una base que permite crecer.",
+        "href": "/servicios/plataformas-digitales",
+        "slug": "plataformas-digitales"
+      },
+      {
+        "title": "Integraciones",
+        "items": [
+          "Integraciones mediante APIs",
+          "Pasarelas de pago",
+          "Servicios externos",
+          "Sincronización de datos"
+        ],
+        "detail": "Conectamos tu sistema con las herramientas y servicios que ya usás, para que la información no se cargue dos veces.",
+        "href": "/servicios/software-a-medida",
+        "slug": "software-a-medida"
+      },
+      {
+        "title": "Automatización",
+        "items": [
+          "Automatización de procesos",
+          "Conexión entre herramientas",
+          "Flujos de trabajo",
+          "Optimización operativa"
+        ],
+        "detail": "Las tareas repetitivas dejan de hacerse a mano y la operación gana tiempo y orden.",
+        "href": "/servicios/software-a-medida",
+        "slug": "software-a-medida"
+      }
+    ]
+  },
+  "ecosystem": {
+    "eyebrow": "Ecosistema Kodexa",
+    "title": "Más que herramientas.",
+    "titleAccent": "Un ecosistema.",
+    "lead": "Kodexa desarrolla, implementa e integra soluciones que pueden funcionar de manera independiente o complementarse para construir una estructura tecnológica adaptada a cada negocio.",
+    "core": "Desarrollo e integración",
+    "hint": "Elegí una pieza para ver cómo se conecta.",
+    "legendAvailable": "Conexión disponible hoy",
+    "legendProject": "Se desarrolla según cada proyecto",
+    "connectsWith": "Se complementa con",
+    "statement": "Cada solución puede funcionar por separado. Juntas, pueden construir mucho más.",
+    "button": "Quiero armar mi ecosistema",
+    "message": "Hola Kodexa! Quiero ver cómo combinar sus soluciones para mi negocio.",
+    "nodes": {
+      "nodo": {
+        "name": "Nodo CRM",
+        "text": "Clientes, leads y oportunidades de tu equipo en un solo lugar."
+      },
+      "nexo": {
+        "name": "Nexo",
+        "text": "Atiende por WhatsApp, responde consultas y agenda turnos."
+      },
+      "web": {
+        "name": "Desarrollo web",
+        "text": "Sitios, landings y plataformas diseñadas a medida."
+      },
+      "integraciones": {
+        "name": "Integraciones",
+        "text": "APIs, pasarelas de pago y servicios externos conectados a tu operación."
+      },
+      "automatizacion": {
+        "name": "Automatizaciones",
+        "text": "Procesos y flujos de trabajo que dejan de hacerse a mano."
+      },
+      "infraestructura": {
+        "name": "Infraestructura",
+        "text": "Puesta en producción, hosting y despliegue de cada solución."
+      }
+    }
+  },
+  "projects": {
+    "eyebrow": "Proyectos",
+    "title": "Tecnología aplicada a",
+    "titleAccent": "proyectos reales.",
+    "lead": "Trabajos para clientes y proyectos en los que participamos. Sin métricas inventadas: lo que hicimos, tal como es.",
+    "visit": "Ver sitio",
+    "case": "Leer el caso",
+    "all": "Ver todos los proyectos",
+    "via": "Junto a {partner}"
+  },
+  "process": {
+    "eyebrow": "Cómo trabajamos",
+    "title": "De una idea a una",
+    "titleAccent": "solución concreta.",
+    "steps": [
+      {
+        "title": "Entendemos",
+        "text": "Analizamos el negocio, sus necesidades y sus objetivos."
+      },
+      {
+        "title": "Diseñamos",
+        "text": "Definimos la experiencia, la estructura y la solución."
+      },
+      {
+        "title": "Construimos",
+        "text": "Desarrollamos e implementamos la tecnología."
+      },
+      {
+        "title": "Evolucionamos",
+        "text": "Acompañamos, optimizamos y ampliamos la solución."
+      }
+    ]
+  },
+  "final": {
+    "eyebrow": "Empecemos",
+    "title": "Hay algo nuevo que podemos",
+    "titleAccent": "construir juntos.",
+    "lead": "Contanos qué necesita tu negocio. Pensemos cómo llevarlo a la realidad.",
+    "button": "Hablemos de tu proyecto"
   }
 }

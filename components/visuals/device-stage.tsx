@@ -170,7 +170,7 @@ export function Phone({ children }: { children: React.ReactNode }) {
   return (
     <div className="eco-float absolute left-[552px] top-[128px] w-[204px]">
       <div className="rounded-[40px] bg-[linear-gradient(160deg,#45474d,#121316)] p-[7px] shadow-[0_50px_70px_-30px_rgb(32_33_36/0.7),0_0_0_1px_rgb(255_255_255/0.1)_inset]">
-        <div className="relative h-[400px] overflow-hidden rounded-[33px] bg-[#f4efe8]">
+        <div className="relative h-[400px] overflow-hidden rounded-[33px] bg-[#eef0f5]">
           {/* isla */}
           <div className="absolute left-1/2 top-[8px] z-20 h-[20px] w-[66px] -translate-x-1/2 rounded-full bg-black" />
           {children}

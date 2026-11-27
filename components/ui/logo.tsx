@@ -15,7 +15,7 @@ export function Logo({ className }: { className?: string }) {
   return (
     <span className={cn("inline-flex items-center gap-2.5 text-ink", className)}>
       <LogoMark />
-      <span className="text-[1.15rem] font-semibold tracking-[-0.03em]">Kodexa</span>
+      <span className="font-[family-name:var(--font-display)] text-[1.2rem] font-bold tracking-[-0.035em]">Kodexa</span>
     </span>
   )
 }

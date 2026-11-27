@@ -50,7 +50,7 @@ export default async function ServiciosPage() {
                           <p className="mt-2 max-w-xl text-[0.97rem] text-ink-soft">{s.summary}</p>
                           <p className="t-label mt-4 text-ink-faint">{t("servicios.goal", { goal: s.goal })}</p>
                         </div>
-                        <span className="grid h-11 w-11 place-items-center rounded-full border border-line transition-all duration-300 group-hover:border-brand group-hover:bg-brand">
+                        <span className="grid h-11 w-11 place-items-center rounded-full border border-line transition-all duration-300 group-hover:border-brand group-hover:bg-brand group-hover:text-white">
                           <ArrowRight width={18} height={18} />
                           <span className="sr-only">{t("servicios.view", { title: s.title })}</span>
                         </span>

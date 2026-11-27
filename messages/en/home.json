@@ -1,6 +1,6 @@
 {
   "hero": {
-    "eyebrow": "Web development & digital solutions",
+    "eyebrow": "Products · Development · Integrations",
     "titleBefore": "Custom web design and development to",
     "titleHighlight": "grow",
     "titleAfter": "your business",
@@ -9,7 +9,30 @@
     "primaryMessage": "Hi Kodexa! I'd like to discuss my project.",
     "secondary": "Explore our work",
     "trust": "Direct contact with the people who design and build · Personalized attention",
-    "subtitle": "Digital solutions built around your business."
+    "subtitle": "Digital solutions built around your business.",
+    "line1": "We build technology to",
+    "highlight": "connect",
+    "after": "your business.",
+    "lead2": "We design digital products, build custom solutions and connect tools to transform the way businesses work.",
+    "explore": "See what we do",
+    "talk": "Let's talk",
+    "talkMessage": "Hi Kodexa! I'd like to talk about my business.",
+    "indexLabel": "What we do",
+    "index": [
+      {
+        "label": "Digital products",
+        "href": "#productos"
+      },
+      {
+        "label": "Custom development",
+        "href": "#soluciones"
+      },
+      {
+        "label": "Integrations & ecosystems",
+        "href": "#ecosistema"
+      }
+    ],
+    "visualLabel": "Abstract composition: a core connected to Nodo, Nexo, web, APIs, data and infrastructure."
   },
   "studio": {
     "eyebrow": "The studio",
@@ -132,5 +155,177 @@
     "lead": "Notes on real product and development decisions, and work in progress.",
     "read": "Read article",
     "all": "See all resources"
+  },
+  "products": {
+    "eyebrow": "Digital products",
+    "title": "Products that solve",
+    "titleAccent": "real problems.",
+    "lead": "We build our own tools to simplify processes, organize businesses and improve customer relationships.",
+    "nodo": {
+      "name": "Nodo CRM",
+      "kicker": "Sales management",
+      "desc": "Bring customers, leads, opportunities and activities together in one place.",
+      "benefits": [
+        "Leads, contacts and opportunities organized by stage",
+        "Tasks and follow-up for every salesperson",
+        "Team roles and data isolated per company",
+        "Inquiries from Nexo arrive as leads automatically"
+      ],
+      "cta": "Discover Nodo",
+      "imageAlt": "Home page of nodo.kodexa.ar, Kodexa's CRM"
+    },
+    "nexo": {
+      "name": "Nexo",
+      "kicker": "Digital assistant",
+      "desc": "A new way to connect your business with its customers and automate its operations.",
+      "benefits": [
+        "Answers on WhatsApp using your business's real information",
+        "Books appointments based on your availability",
+        "Pause it and take over whenever you want"
+      ],
+      "cta": "Discover Nexo"
+    },
+    "visit": "Visit site",
+    "note": "Our own products are used as they are, with plans and setup. If you need something built from scratch, that's what custom development is for."
+  },
+  "solutions": {
+    "eyebrow": "Development & solutions",
+    "title": "We design and build what",
+    "titleAccent": "your business needs.",
+    "lead": "From a digital presence to a full platform. We build solutions tailored to each project, without limiting what's possible to a template.",
+    "more": "See service",
+    "consult": "Ask about my project",
+    "whatsappMessage": "Hi Kodexa! I'd like to ask about a project for my business.",
+    "all": "See all services",
+    "areas": [
+      {
+        "title": "Digital presence",
+        "items": [
+          "Corporate websites",
+          "Landing pages",
+          "Digital catalogs",
+          "Online stores"
+        ],
+        "detail": "Custom-designed, fast, SEO-ready websites built so people find you and get in touch.",
+        "href": "/servicios/desarrollo-web",
+        "slug": "desarrollo-web"
+      },
+      {
+        "title": "Systems & platforms",
+        "items": [
+          "Management systems",
+          "Web platforms",
+          "Custom applications",
+          "MVPs and new digital products"
+        ],
+        "detail": "Applications with users, roles and their own logic, built on a foundation that can grow.",
+        "href": "/servicios/plataformas-digitales",
+        "slug": "plataformas-digitales"
+      },
+      {
+        "title": "Integrations",
+        "items": [
+          "API integrations",
+          "Payment gateways",
+          "External services",
+          "Data synchronization"
+        ],
+        "detail": "We connect your system with the tools and services you already use, so information is never entered twice.",
+        "href": "/servicios/software-a-medida",
+        "slug": "software-a-medida"
+      },
+      {
+        "title": "Automation",
+        "items": [
+          "Process automation",
+          "Connecting tools",
+          "Workflows",
+          "Operational optimization"
+        ],
+        "detail": "Repetitive tasks stop being done by hand, and your operation gains time and order.",
+        "href": "/servicios/software-a-medida",
+        "slug": "software-a-medida"
+      }
+    ]
+  },
+  "ecosystem": {
+    "eyebrow": "The Kodexa ecosystem",
+    "title": "More than tools.",
+    "titleAccent": "An ecosystem.",
+    "lead": "Kodexa builds, implements and integrates solutions that can work on their own or complement each other to create a technology structure tailored to each business.",
+    "core": "Development & integration",
+    "hint": "Pick a piece to see how it connects.",
+    "legendAvailable": "Connection available today",
+    "legendProject": "Built for each project",
+    "connectsWith": "Works together with",
+    "statement": "Each solution can work on its own. Together, they can build much more.",
+    "button": "I want to build my ecosystem",
+    "message": "Hi Kodexa! I'd like to see how to combine your solutions for my business.",
+    "nodes": {
+      "nodo": {
+        "name": "Nodo CRM",
+        "text": "Your team's customers, leads and opportunities in one place."
+      },
+      "nexo": {
+        "name": "Nexo",
+        "text": "Answers on WhatsApp, replies to inquiries and books appointments."
+      },
+      "web": {
+        "name": "Web development",
+        "text": "Websites, landing pages and platforms designed from scratch."
+      },
+      "integraciones": {
+        "name": "Integrations",
+        "text": "APIs, payment gateways and external services connected to your operation."
+      },
+      "automatizacion": {
+        "name": "Automation",
+        "text": "Processes and workflows that stop being done by hand."
+      },
+      "infraestructura": {
+        "name": "Infrastructure",
+        "text": "Going live, hosting and deployment for every solution."
+      }
+    }
+  },
+  "projects": {
+    "eyebrow": "Projects",
+    "title": "Technology applied to",
+    "titleAccent": "real projects.",
+    "lead": "Work for clients and projects we took part in. No made-up metrics: what we did, as it is.",
+    "visit": "Visit site",
+    "case": "Read the case",
+    "all": "See all projects",
+    "via": "With {partner}"
+  },
+  "process": {
+    "eyebrow": "How we work",
+    "title": "From an idea to a",
+    "titleAccent": "concrete solution.",
+    "steps": [
+      {
+        "title": "We understand",
+        "text": "We analyze the business, its needs and its goals."
+      },
+      {
+        "title": "We design",
+        "text": "We define the experience, the structure and the solution."
+      },
+      {
+        "title": "We build",
+        "text": "We develop and implement the technology."
+      },
+      {
+        "title": "We evolve",
+        "text": "We support, optimize and expand the solution."
+      }
+    ]
+  },
+  "final": {
+    "eyebrow": "Let's start",
+    "title": "There's something new we can",
+    "titleAccent": "build together.",
+    "lead": "Tell us what your business needs. Let's figure out how to make it real.",
+    "button": "Let's talk about your project"
   }
 }
