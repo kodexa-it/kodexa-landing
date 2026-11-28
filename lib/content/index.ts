@@ -5,7 +5,7 @@ import { method, principles, stack } from "./method"
 import { methodEn, principlesEn, stackEn } from "./method.en"
 import { ecosystem, products } from "./products"
 import { ecosystemEn, productsEn } from "./products.en"
-import { kindLabel, projects, featuredSlugs } from "./projects"
+import { kindLabel, projects, featuredSlugs, publishedSlugs } from "./projects"
 import { kindLabelEn, projectsEn } from "./projects.en"
 import { groupMeta, services } from "./services"
 import { groupMetaEn, servicesEn } from "./services.en"
@@ -15,7 +15,7 @@ export function getContent(locale: Locale) {
   const en = locale === "en"
   const svc = en ? servicesEn : services
   const prods = en ? productsEn : products
-  const projs = en ? projectsEn : projects
+  const projs = (en ? projectsEn : projects).filter((p) => publishedSlugs.includes(p.slug))
   const arts = en ? articlesEn : articles
   return {
     services: svc,
@@ -39,6 +39,6 @@ export function getContent(locale: Locale) {
 export const knownSlugs = {
   services: services.map((s) => s.slug),
   products: Object.keys(products),
-  projects: projects.map((p) => p.slug),
+  projects: projects.filter((p) => publishedSlugs.includes(p.slug)).map((p) => p.slug),
   articles: articles.map((a) => a.slug),
 }

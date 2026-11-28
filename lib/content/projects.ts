@@ -93,6 +93,8 @@ export const projects: Project[] = [
   },
 ]
 
-export const featuredSlugs = ["waste-treatment", "mega-promociones", "bigsur-energy", "freschi"]
+/** Proyectos que se muestran en el sitio. Los demás quedan cargados arriba, pero no se publican. */
+export const publishedSlugs = ["waste-treatment"]
+export const featuredSlugs = ["waste-treatment"]
 
 export const getProject = (slug: string) => projects.find((p) => p.slug === slug)

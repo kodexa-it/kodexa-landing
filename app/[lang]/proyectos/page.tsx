@@ -55,6 +55,7 @@ export default async function ProyectosPage() {
             ))}
           </div>
 
+          {projects.some((p) => p.kind === "colaboracion") && (
           <div className="glass mt-12 grid gap-4 p-8 md:grid-cols-[1fr_auto] md:items-center md:p-10">
             <p className="max-w-2xl text-ink-soft">
               <strong className="font-medium text-ink">{t("proyectos.partialLabel")}</strong> {t("proyectos.partial1")}{" "}
@@ -67,6 +68,7 @@ export default async function ProyectosPage() {
               {t("proyectos.products")}
             </Link>
           </div>
+          )}
         </div>
       </Section>
 
