@@ -72,6 +72,7 @@ export function ContactForm({ variant = "general", source = "contacto", defaultP
   const leadSource = locale === "en" ? `${source}_en` : source
   const isProduct = variant === "product"
   const isQuick = variant === "quick"
+  const [moreOpen, setMoreOpen] = useState(false)
   const id = (n: string) => `${uid}-${n}`
 
   const defaultMethod: ContactMethod = locale === "en" ? "email" : "whatsapp"
@@ -291,9 +292,12 @@ export function ContactForm({ variant = "general", source = "contacto", defaultP
   const invalid = (k: keyof LeadErrors, idKey: string = k) =>
     errors[k] ? { "aria-invalid": true as const, "aria-describedby": id(`${idKey}-err`) } : {}
 
-  const f = isQuick ? `${field} !py-3` : field
+  // En la home, en celular, los campos opcionales se despliegan a pedido para que el formulario no sea tan largo.
+  const showMore = moreOpen || Boolean(errors.business || errors.budget || errors.message)
+  const opt = isQuick && !showMore ? "max-md:hidden" : undefined
+  const f = isQuick ? `${field} !bg-white !py-3 !text-[0.95rem]` : field
   const container = isQuick
-    ? "relative rounded-[1.75rem] bg-paper p-6 text-ink shadow-[0_40px_80px_-30px_rgb(0_0_0/0.6)] md:p-8"
+    ? "relative rounded-[1.75rem] bg-paper p-5 text-ink shadow-[0_40px_80px_-30px_rgb(0_0_0/0.6)] md:p-8"
     : "glass relative p-6 text-ink md:p-10"
 
   if (saved) {
@@ -320,7 +324,7 @@ export function ContactForm({ variant = "general", source = "contacto", defaultP
   const skipMessage = directMessage()
 
   const budgetField = isProduct ? null : (
-          <div className={isQuick ? undefined : "md:col-span-2"}>
+          <div className={isQuick ? opt : "md:col-span-2"}>
             <label htmlFor={id("budget")} className={labelCls}>
               {t("form.budget")} <span className="font-normal text-ink-faint">{t("form.optional")}</span>
             </label>
@@ -354,7 +358,18 @@ export function ContactForm({ variant = "general", source = "contacto", defaultP
       aria-describedby={error ? id("error") : undefined}
       className={container}
     >
-      <div className={cn("grid md:grid-cols-2", isQuick ? "gap-x-4 gap-y-5" : "gap-6")}>
+      {isQuick && (
+        <div className="mb-5 flex items-start justify-between gap-6 border-b border-ink/10 pb-5 md:mb-7 md:pb-6">
+          <div>
+            <h3 className="font-[family-name:var(--font-display)] text-xl font-semibold tracking-[-0.025em] text-ink md:text-[1.4rem]">{t("form.quickTitle")}</h3>
+            <p className="mt-1.5 text-sm text-ink-soft max-md:hidden">{t("form.quickLead")}</p>
+          </div>
+          <span aria-hidden="true" className="mt-1 hidden h-10 w-10 shrink-0 place-items-center rounded-full bg-brand/10 text-brand md:grid">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M4 6h16v12H4z" /><path d="m4 7 8 6 8-6" /></svg>
+          </span>
+        </div>
+      )}
+      <div className={cn("grid md:grid-cols-2", isQuick ? "gap-x-4 gap-y-4 md:gap-y-5" : "gap-6")}>
         {/* Anti-spam: campo invisible para personas (los bots suelen completarlo). */}
         <div aria-hidden="true" className="absolute -left-[9999px] h-px w-px overflow-hidden">
           <label htmlFor={id("hp")}>{t("form.honeypot")}</label>
@@ -377,7 +392,7 @@ export function ContactForm({ variant = "general", source = "contacto", defaultP
           />
           <FieldError id={id("name-err")} msg={errors.name} />
         </div>
-        <div>
+        <div className={opt}>
           <label htmlFor={id("business")} className={labelCls}>
             {t("form.business")} <span className="font-normal text-ink-faint">{t("form.optional")}</span>
           </label>
@@ -407,12 +422,17 @@ export function ContactForm({ variant = "general", source = "contacto", defaultP
         ) : (
           <div className={isQuick ? undefined : "md:col-span-2"}>
             <label htmlFor={id("type")} className={labelCls}>{t("form.projectType")}</label>
-            <select id={id("type")} required value={values.projectType} onChange={(e) => set("projectType", e.target.value)} className={f} {...invalid("projectType", "type")}>
+            <div className="relative">
+            <select id={id("type")} required value={values.projectType} onChange={(e) => set("projectType", e.target.value)} className={cn(f, isQuick && "appearance-none pr-10", isQuick && !values.projectType && "text-ink-faint")} {...invalid("projectType", "type")}>
               <option value="" disabled>{t("form.select")}</option>
               {projectTypes.map(({ label, service }) => (
-                <option key={label} value={label}>{t(`form.types.${service}`)}</option>
+                <option key={label} value={label} className="text-ink">{t(`form.types.${service}`)}</option>
               ))}
             </select>
+            {isQuick && (
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-ink-faint"><path d="m6 9 6 6 6-6" /></svg>
+            )}
+            </div>
             <FieldError id={id("type-err")} msg={errors.projectType} />
           </div>
         )}
@@ -420,11 +440,11 @@ export function ContactForm({ variant = "general", source = "contacto", defaultP
 
         <fieldset className={isQuick ? undefined : "md:col-span-2"}>
           <legend className={labelCls}>{isQuick ? t("form.methodLegendShort") : t("form.methodLegend")}</legend>
-          <div className="grid grid-cols-2 gap-3">
+          <div className={cn("grid grid-cols-2", isQuick ? "gap-1 rounded-2xl border border-ink/12 bg-white p-1" : "gap-3")}>
             {(locale === "en" ? (["email", "whatsapp"] as const) : (["whatsapp", "email"] as const)).map((m) => (
               <label
                 key={m}
-                className={cn(isQuick ? "px-2 py-3" : "px-4 py-3.5", "flex cursor-pointer items-center justify-center gap-2 rounded-2xl border border-ink/12 bg-white/80 text-[0.95rem] font-medium text-ink transition-colors hover:border-ink/25 has-[:checked]:border-ink has-[:checked]:bg-ink has-[:checked]:text-white has-[:focus-visible]:ring-4 has-[:focus-visible]:ring-brand/25")}
+                className={cn(isQuick ? "rounded-xl px-2 py-2 text-sm hover:bg-mist" : "rounded-2xl border border-ink/12 bg-white/80 px-4 py-3.5 text-[0.95rem] hover:border-ink/25", "flex cursor-pointer items-center justify-center gap-2 font-medium text-ink transition-colors has-[:checked]:border-ink has-[:checked]:bg-ink has-[:checked]:text-white has-[:focus-visible]:ring-4 has-[:focus-visible]:ring-brand/25")}
               >
                 <input
                   id={id(`m-${m}`)}
@@ -437,7 +457,7 @@ export function ContactForm({ variant = "general", source = "contacto", defaultP
                 />
                 {m === "whatsapp" ? (
                   <>
-                    <Whatsapp width={18} height={18} className="shrink-0" /> WhatsApp
+                    <Whatsapp width={isQuick ? 16 : 18} height={isQuick ? 16 : 18} className="shrink-0" /> WhatsApp
                   </>
                 ) : (
                   "Email"
@@ -485,7 +505,7 @@ export function ContactForm({ variant = "general", source = "contacto", defaultP
           <FieldError id={id("contact-err")} msg={values.method === "whatsapp" ? errors.whatsapp : errors.email} />
         </div>
 
-        <div className="md:col-span-2">
+        <div className={cn("md:col-span-2", opt)}>
           <label htmlFor={id("message")} className={labelCls}>
             {t("form.message")} <span className="font-normal text-ink-faint">{t("form.optional")}</span>
           </label>
@@ -502,10 +522,39 @@ export function ContactForm({ variant = "general", source = "contacto", defaultP
           <FieldError id={id("message-err")} msg={errors.message} />
         </div>
 
+        {isQuick && !showMore && (
+          <button
+            type="button"
+            onClick={() => setMoreOpen(true)}
+            className="inline-flex w-fit items-center gap-2 text-sm font-medium text-brand-ink md:hidden"
+          >
+            <span aria-hidden="true" className="grid h-5 w-5 place-items-center rounded-full bg-brand/10 text-base leading-none">+</span>
+            {t("form.moreDetails")}
+          </button>
+        )}
         {!isQuick && budgetField}
 
         <div className="md:col-span-2">
-          <div className="flex flex-col gap-3 sm:flex-row">
+          {isQuick ? (
+            <div className="flex flex-col gap-3 md:gap-4">
+              <Button type="submit" disabled={busy !== null} className="w-full">
+                {busy === "contact_me" ? t("form.sending") : t("form.contactMe")}
+              </Button>
+              <p className="flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-sm text-ink-soft">
+                {t("form.quickWhatsappPrompt")}
+                <button
+                  type="button"
+                  disabled={busy !== null}
+                  onClick={() => void submit("whatsapp")}
+                  className="inline-flex items-center gap-1.5 font-medium text-ink underline decoration-ink/25 underline-offset-4 transition-colors hover:text-brand-ink hover:decoration-brand disabled:opacity-60"
+                >
+                  <Whatsapp width={15} height={15} className="shrink-0" />
+                  {busy === "whatsapp" ? t("form.saving") : t("form.continueWhatsapp")}
+                </button>
+              </p>
+            </div>
+          ) : (
+            <div className="flex flex-col gap-3 sm:flex-row">
             <Button type="submit" disabled={busy !== null} className="sm:flex-1">
               {busy === "contact_me" ? t("form.sending") : t("form.contactMe")}
             </Button>
@@ -513,7 +562,8 @@ export function ContactForm({ variant = "general", source = "contacto", defaultP
               <Whatsapp width={18} height={18} />
               {busy === "whatsapp" ? t("form.saving") : t("form.continueWhatsapp")}
             </Button>
-          </div>
+            </div>
+          )}
 
           <div aria-live="polite">
             {error && (
@@ -534,16 +584,28 @@ export function ContactForm({ variant = "general", source = "contacto", defaultP
               </p>
             )}
           </div>
-          <p className="mt-4 text-center text-sm text-ink-faint">{t("form.reply")}</p>
-          <p className="mt-1 text-center text-sm text-ink-faint">
-            {t("form.privacy")}{" "}
-            <Link href="/privacidad" className="font-medium text-brand-ink underline underline-offset-4">
-              {t("form.privacyLink")}
-            </Link>
-            .
-          </p>
+          {isQuick ? (
+            <p className="mt-5 border-t border-ink/10 pt-4 text-center text-xs leading-relaxed text-ink-faint">
+              {t("form.reply")} {t("form.privacy")}{" "}
+              <Link href="/privacidad" className="font-medium text-brand-ink underline underline-offset-4">
+                {t("form.privacyLink")}
+              </Link>
+              .
+            </p>
+          ) : (
+            <>
+              <p className="mt-4 text-center text-sm text-ink-faint">{t("form.reply")}</p>
+              <p className="mt-1 text-center text-sm text-ink-faint">
+                {t("form.privacy")}{" "}
+                <Link href="/privacidad" className="font-medium text-brand-ink underline underline-offset-4">
+                  {t("form.privacyLink")}
+                </Link>
+                .
+              </p>
+            </>
+          )}
           {contactEmail && (
-            <p className="mt-1 text-center text-sm text-ink-faint">
+            <p className={cn("mt-1 text-center text-ink-faint", isQuick ? "text-xs" : "text-sm")}>
               {t("form.emailAlt")}{" "}
               <EmailLink location={`form_${source}`} className="font-medium text-brand-ink underline underline-offset-4">
                 {contactEmail}

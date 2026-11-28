@@ -124,7 +124,7 @@ export function EcosystemMap({ labels }: { labels: Labels }) {
             <circle cx={C[0]} cy={C[1]} r="64" fill="none" stroke="#ffffff" strokeOpacity="0.5" />
             <circle cx={C[0]} cy={C[1]} r="88" fill="none" stroke="#6485f2" strokeOpacity="0.35" className="eco-pulse" />
             <svg x={C[0] - 22} y={C[1] - 24} width="44" height="48" viewBox="150 122 215 240" fill="#101114" stroke="#101114" strokeWidth="22" strokeLinejoin="round">
-              <path d="M171 146h66v96l-68 100h-2c-6 0-1-6-1-10Z" />
+              <path d="M171 146h66v96l-70 100Z" />
               <path d="M252 238 334 148h12v90Z" />
               <path d="M254 258 342 316v26h-88Z" />
             </svg>

@@ -81,5 +81,9 @@
   "privacy": "Usaremos tus datos únicamente para responder tu consulta.",
   "privacyLink": "Política de privacidad",
   "budgetPlaceholderShort": "Ej: USD 1.500 o ARS",
-  "methodLegendShort": "¿Cómo te contactamos?"
+  "methodLegendShort": "¿Cómo te contactamos?",
+  "quickTitle": "Contanos sobre tu proyecto",
+  "quickLead": "Completá estos datos y te contactamos por el medio que elijas.",
+  "quickWhatsappPrompt": "¿Preferís seguir la charla ahora?",
+  "moreDetails": "Agregar más detalles (opcional)"
 }

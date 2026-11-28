@@ -81,5 +81,9 @@
   "privacy": "We'll use your details only to reply to your inquiry.",
   "privacyLink": "Privacy policy",
   "budgetPlaceholderShort": "e.g. USD 1,500",
-  "methodLegendShort": "How should we reach you?"
+  "methodLegendShort": "How should we reach you?",
+  "quickTitle": "Tell us about your project",
+  "quickLead": "Fill in these details and we'll reach out the way you prefer.",
+  "quickWhatsappPrompt": "Rather keep talking now?",
+  "moreDetails": "Add more details (optional)"
 }
