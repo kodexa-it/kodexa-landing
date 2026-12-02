@@ -2,8 +2,8 @@ import type { Product } from "./products"
 
 // English version of lib/content/products.ts. Product names (Elio, Nodo) are brand names and stay as is.
 export const productsEn: Record<Product["slug"], Product> = {
-  nexo: {
-    slug: "nexo",
+  elio: {
+    slug: "elio",
     name: "Elio",
     badge: "EL",
     logo: "/brand/elio-mark.png",
@@ -121,6 +121,6 @@ export const productsEn: Record<Product["slug"], Product> = {
 
 export const ecosystemEn = [
   { key: "web", name: "Web", title: "Your digital presence.", hook: "Get found.", href: "/servicios/desarrollo-web" },
-  { key: "nexo", name: "Elio", title: "Customer service and automation.", hook: "Make it possible to serve them.", href: "/productos/nexo" },
+  { key: "nexo", name: "Elio", title: "Customer service and automation.", hook: "Make it possible to serve them.", href: "/productos/elio" },
   { key: "nodo", name: "Nodo", title: "Sales management.", hook: "Keep track of what happens with your customers.", href: "/productos/nodo" },
 ] as const

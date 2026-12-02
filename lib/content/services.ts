@@ -362,7 +362,7 @@ export const services: Service[] = [
       eyebrow: "Producto propio",
       title: "Elio, una plataforma de Kodexa",
       text: "Elio es una plataforma con autenticación, panel de administración y suscripciones que desarrollamos internamente. Es la mejor evidencia de lo que podemos construir.",
-      href: "/productos/nexo",
+      href: "/productos/elio",
       linkLabel: "Conocer Elio",
     },
     faq: [
@@ -422,7 +422,7 @@ export const services: Service[] = [
       eyebrow: "Producto propio",
       title: "Elio: un SaaS que construimos nosotros",
       text: "Elio es un asistente con inteligencia artificial para negocios, ya en producción. Es la prueba de que sabemos construir un producto SaaS de punta a punta, no solo sitios web.",
-      href: "/productos/nexo",
+      href: "/productos/elio",
       linkLabel: "Conocer Elio",
     },
     faq: [

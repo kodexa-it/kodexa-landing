@@ -4,7 +4,7 @@ import { pickLocale, isBot, toPublicPath, parsePublicPath, equivalentPath } from
 
 const known = {
   services: ["desarrollo-web", "mvp"],
-  products: ["nexo", "nodo"],
+  products: ["elio", "nodo"],
   projects: [],
   articles: ["que-aprendimos-construyendo-un-saas-desde-cero"],
 }
@@ -42,7 +42,7 @@ test("toPublicPath", () => {
   assert.equal(toPublicPath("/servicios/desarrollo-web", "en"), "/en/services/web-development")
   assert.equal(toPublicPath("/equipo-it", "en"), "/en/it-team")
   assert.equal(toPublicPath("/contacto?service=mvp#form", "en"), "/en/contact?service=mvp#form")
-  assert.equal(toPublicPath("/productos/nexo", "en"), "/en/products/nexo")
+  assert.equal(toPublicPath("/productos/elio", "en"), "/en/products/elio")
 })
 test("parsePublicPath: ida y vuelta y canonicalización", () => {
   assert.deepEqual(parsePublicPath("/en/services/web-development"), { locale: "en", internal: "/servicios/desarrollo-web", canonical: "/en/services/web-development" })
@@ -62,8 +62,8 @@ test("equivalentPath", () => {
 })
 
 test("URLs legadas se normalizan en ambos idiomas", () => {
-  assert.equal(parsePublicPath("/proyectos/nexo").canonical, "/productos/nexo")
-  assert.equal(parsePublicPath("/en/projects/nexo").canonical, "/en/products/nexo")
+  assert.equal(parsePublicPath("/proyectos/nexo").canonical, "/productos/elio")
+  assert.equal(parsePublicPath("/en/projects/nexo").canonical, "/en/products/elio")
 })
 
 test("artículo del caso: slug en inglés y equivalencia entre idiomas", () => {

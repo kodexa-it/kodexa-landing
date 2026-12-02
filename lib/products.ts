@@ -9,7 +9,7 @@ export const products = {
     description:
       "Atiende a tus clientes por WhatsApp, responde consultas y gestiona reservas por vos, usando la información real de tu negocio.",
     cta: "Conocer Elio",
-    href: "/productos/nexo",
+    href: "/productos/elio",
   },
   nodo: {
     name: "Nodo",
@@ -35,7 +35,7 @@ export const ecosystem = [
     name: "ELIO",
     title: "Atención y automatización.",
     hook: "Hacé que puedan atenderte.",
-    href: "/productos/nexo",
+    href: "/productos/elio",
   },
   {
     key: "nodo",

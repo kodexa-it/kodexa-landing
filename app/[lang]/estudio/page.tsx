@@ -60,7 +60,7 @@ export default async function EstudioPage() {
             </ul>
             <p className="mt-8 text-ink-soft">
               {t("estudio.own1")}{" "}
-              <Link href="/productos/nexo" className="font-medium text-brand-ink underline underline-offset-4">Elio</Link> {t("estudio.own2")}{" "}
+              <Link href="/productos/elio" className="font-medium text-brand-ink underline underline-offset-4">Elio</Link> {t("estudio.own2")}{" "}
               <Link href="/recursos" className="font-medium text-brand-ink underline underline-offset-4">{t("estudio.resources")}</Link>.
             </p>
           </div>

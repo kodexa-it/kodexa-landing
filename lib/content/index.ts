@@ -22,7 +22,7 @@ export function getContent(locale: Locale) {
     getService: (slug: string) => svc.find((s) => s.slug === slug),
     groupMeta: en ? groupMetaEn : groupMeta,
     products: prods,
-    productList: [prods.nexo, prods.nodo],
+    productList: [prods.elio, prods.nodo],
     ecosystem: en ? ecosystemEn : ecosystem,
     projects: projs,
     getProject: (slug: string) => projs.find((p) => p.slug === slug),

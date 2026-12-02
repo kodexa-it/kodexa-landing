@@ -125,7 +125,7 @@ export function toPublicPath(internal: string, locale: Locale): string {
   return `/en${out.length ? `/${out.join("/")}` : ""}${tail}`
 }
 
-const legacyInternal: Record<string, string> = { "/proyectos/nexo": "/productos/nexo" }
+const legacyInternal: Record<string, string> = { "/proyectos/nexo": "/productos/elio", "/productos/nexo": "/productos/elio" }
 
 export type ParsedPath = {
   locale: Locale

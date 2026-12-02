@@ -4,7 +4,7 @@ type EventProps = Record<string, string | number | boolean | null>
 
 /**
  * Único punto de medición de eventos de conversión.
- * - Vercel Analytics ya mide las visitas por ruta (/, /productos, /productos/nexo, /productos/nodo).
+ * - Vercel Analytics ya mide las visitas por ruta (/, /productos, /productos/elio, /productos/nodo).
  * - Si más adelante se suma GTM / Google Ads, los eventos ya salen por window.dataLayer.
  */
 export function trackEvent(name: string, props?: EventProps) {

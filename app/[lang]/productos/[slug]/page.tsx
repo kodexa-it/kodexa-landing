@@ -22,7 +22,7 @@ type Params = { params: Promise<{ slug: string }> }
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { slug } = await params
   const { locale, t } = await getT()
-  const p = getContent(locale).products[slug as "nexo" | "nodo"]
+  const p = getContent(locale).products[slug as "elio" | "nodo"]
   if (!p) return {}
   return pageMetadata({
     locale,
@@ -39,7 +39,7 @@ export default async function ProductPage({ params }: Params) {
   const { slug } = await params
   const { locale, t } = await getT()
   const { products, ecosystem } = getContent(locale)
-  const p = products[slug as "nexo" | "nodo"]
+  const p = products[slug as "elio" | "nodo"]
   if (!p) notFound()
 
   return (

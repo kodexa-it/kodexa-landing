@@ -6,7 +6,7 @@ export type LeadType = "web" | "software" | "product" | "other"
 type Block = { title: string; text: string }
 
 export type Product = {
-  slug: "nexo" | "nodo"
+  slug: "elio" | "nodo"
   name: string
   badge: string
   /** Isotipo propio (si existe). */
@@ -39,8 +39,8 @@ export type Product = {
 }
 
 export const products: Record<Product["slug"], Product> = {
-  nexo: {
-    slug: "nexo",
+  elio: {
+    slug: "elio",
     name: "Elio",
     badge: "EL",
     logo: "/brand/elio-mark.png",
@@ -158,10 +158,10 @@ export const products: Record<Product["slug"], Product> = {
   },
 }
 
-export const productList = [products.nexo, products.nodo]
+export const productList = [products.elio, products.nodo]
 
 export const ecosystem = [
   { key: "web", name: "Web", title: "Tu presencia digital.", hook: "Hacé que te encuentren.", href: "/servicios/desarrollo-web" },
-  { key: "nexo", name: "Elio", title: "Atención y automatización.", hook: "Hacé que puedan atenderte.", href: "/productos/nexo" },
+  { key: "nexo", name: "Elio", title: "Atención y automatización.", hook: "Hacé que puedan atenderte.", href: "/productos/elio" },
   { key: "nodo", name: "Nodo", title: "Gestión comercial.", hook: "Hacé que puedas organizar lo que pasa con tus clientes.", href: "/productos/nodo" },
 ] as const

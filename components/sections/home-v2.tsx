@@ -161,7 +161,7 @@ export async function ProductsShowcase() {
                 ))}
               </ul>
               <div className="mt-10 flex flex-wrap items-center gap-3">
-                <ButtonLink href="/productos/nexo" event="cta_click" eventProps={{ location: "home_products", label: "conocer_nexo" }}>
+                <ButtonLink href="/productos/elio" event="cta_click" eventProps={{ location: "home_products", label: "conocer_nexo" }}>
                   {t("home.products.nexo.cta")} <ArrowRight width={18} height={18} className="transition-transform duration-300 group-hover:translate-x-1" />
                 </ButtonLink>
                 {nexo.site && (
