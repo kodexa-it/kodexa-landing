@@ -8,10 +8,10 @@ export const productsEn: Record<Product["slug"], Product> = {
     badge: "EL",
     logo: "/brand/elio-mark.png",
     site: {
-      url: "https://nexo.kodexa.ar/",
-      label: "nexo.kodexa.ar",
+      url: "https://elio.kodexa.ar/",
+      label: "elio.kodexa.ar",
       image: "/images/elio.png",
-      imageAlt: "Home page of nexo.kodexa.ar: the smart assistant for your business (the live site is in Spanish)",
+      imageAlt: "Home page of elio.kodexa.ar: the smart assistant for your business (the live site is in Spanish)",
     },
     tagline: "Your commercial assistant.",
     summary:

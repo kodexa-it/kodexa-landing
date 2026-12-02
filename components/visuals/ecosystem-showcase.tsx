@@ -130,7 +130,7 @@ export function ElioPanel() {
   const taken: [number, number][] = [[0, 0], [2, 0], [0, 1], [1, 1], [0, 2], [2, 3], [1, 4]]
   return (
     <div className="absolute inset-0 flex bg-[#f6f7fb] text-ink">
-      <BrowserBar url="nexo.kodexa.ar/panel" />
+      <BrowserBar url="elio.kodexa.ar/panel" />
       {/* sidebar */}
       <div className="eco-in mt-[30px] flex w-[128px] shrink-0 flex-col gap-1 border-r border-ink/[0.06] bg-white px-3 py-3" style={d(0)}>
         <div className="mb-2 flex items-center gap-1.5">

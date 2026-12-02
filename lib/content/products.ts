@@ -45,10 +45,10 @@ export const products: Record<Product["slug"], Product> = {
     badge: "EL",
     logo: "/brand/elio-mark.png",
     site: {
-      url: "https://nexo.kodexa.ar/",
-      label: "nexo.kodexa.ar",
+      url: "https://elio.kodexa.ar/",
+      label: "elio.kodexa.ar",
       image: "/images/elio.png",
-      imageAlt: "Inicio de nexo.kodexa.ar: el asistente inteligente para tu negocio",
+      imageAlt: "Inicio de elio.kodexa.ar: el asistente inteligente para tu negocio",
     },
     tagline: "Tu asistente comercial.",
     summary:
