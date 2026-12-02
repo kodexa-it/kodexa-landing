@@ -28,17 +28,17 @@ const projectTypes: { label: string; leadType: LeadType; service: string }[] = [
   { label: "Tienda online", leadType: "web", service: "tienda-online" },
   { label: "Sistema a medida", leadType: "software", service: "sistema-a-medida" },
   { label: "Automatización", leadType: "software", service: "automatizacion" },
-  { label: "Nexo", leadType: "product", service: "nexo" },
+  { label: "Elio", leadType: "product", service: "nexo" },
   { label: "Nodo", leadType: "product", service: "nodo" },
   { label: "Otro", leadType: "other", service: "otro" },
 ]
 
 /** `label` canónico (español); lo visible sale de form.interests.<value>. */
 const productInterests: { label: string; value: ProductInterest; projectType: string; service: string }[] = [
-  { label: "Nexo — asistente digital", value: "nexo", projectType: "Nexo", service: "nexo" },
+  { label: "Elio — asistente comercial", value: "nexo", projectType: "Elio", service: "nexo" },
   { label: "Nodo — CRM", value: "nodo", projectType: "Nodo", service: "nodo" },
-  { label: "Nexo + Nodo", value: "bundle", projectType: "Nexo + Nodo", service: "nexo-nodo" },
-  { label: "Todavía no sé cuál", value: "unknown", projectType: "Producto Kodexa (Nexo / Nodo)", service: "productos" },
+  { label: "Elio + Nodo", value: "bundle", projectType: "Elio + Nodo", service: "nexo-nodo" },
+  { label: "Todavía no sé cuál", value: "unknown", projectType: "Producto Kodexa (Elio / Nodo)", service: "productos" },
 ]
 
 /** Servicio de interés que llega por `?servicio=<slug>` desde los CTA de servicios → tipo de proyecto canónico. */
@@ -59,7 +59,7 @@ const labelCls = "mb-2 block text-sm font-medium text-ink"
 type Action = "contact_me" | "whatsapp"
 
 type Props = {
-  /** "general" = consulta de proyecto. "product" = interés en Nexo/Nodo. "quick" = igual que general, con estilo para fondo oscuro (home). */
+  /** "general" = consulta de proyecto. "product" = interés en Elio/Nodo. "quick" = igual que general, con estilo para fondo oscuro (home). */
   variant?: "general" | "product" | "quick"
   /** Identifica desde qué página se envió (campo oculto para segmentar leads). */
   source?: string

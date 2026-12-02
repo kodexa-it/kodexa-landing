@@ -5,7 +5,7 @@ import { useEffect, useRef } from "react"
 /**
  * Núcleo Kodexa: composición abstracta del hero.
  * Un núcleo central, órbitas inclinadas, conexiones curvas hacia seis piezas
- * (Nodo, Nexo, web, APIs, datos, infraestructura), partículas y planos translúcidos.
+ * (Nodo, Elio, web, APIs, datos, infraestructura), partículas y planos translúcidos.
  * Todo es SVG + CSS: sin librerías 3D. La entrada se dibuja con stroke-dashoffset;
  * el scroll y el puntero sólo mueven transform. Con prefers-reduced-motion queda estático.
  */
@@ -14,7 +14,7 @@ type Sat = { id: string; label: string; x: number; y: number; c: [number, number
 
 const SATS: Sat[] = [
   { id: "nodo", label: "NODO", x: 648, y: 232, c: [560, 372], lx: 22, ly: -14 },
-  { id: "nexo", label: "NEXO", x: 694, y: 478, c: [566, 520], lx: 22, ly: 5 },
+  { id: "nexo", label: "ELIO", x: 694, y: 478, c: [566, 520], lx: 22, ly: 5 },
   { id: "web", label: "WEB", x: 516, y: 690, c: [392, 588], lx: 20, ly: 22 },
   { id: "api", label: "APIS", x: 186, y: 604, c: [262, 472], lx: -20, ly: 24, anchor: "end" },
   { id: "data", label: "DATOS", x: 108, y: 356, c: [252, 300], lx: -22, ly: 5, anchor: "end" },

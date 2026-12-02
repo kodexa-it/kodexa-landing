@@ -39,5 +39,5 @@ export const principles = [
   },
 ]
 
-/** Stack que Kodexa declara públicamente (ver artículo sobre Nexo y fichas de producto). */
+/** Stack que Kodexa declara públicamente (ver artículo sobre Elio y fichas de producto). */
 export const stack = ["Next.js", "React", "TypeScript", "PostgreSQL", "APIs e integraciones", "Modelos de lenguaje (IA)"]

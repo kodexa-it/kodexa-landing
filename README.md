@@ -29,6 +29,6 @@ URLs conservadas: todas las de kodexa.ar (+ `/estudio`, `/contacto` nuevas). Se 
 2. **Precios** (desde USD 250/500/900/900; USD 300/mes en Equipo IT): vigencia sin confirmar. `showPrices` en `lib/content/site.ts` los oculta. El sitio actual muestra además "Sistemas web a medida desde USD 1800+", que contradice "Software a medida desde USD 900"; no se usó.
 3. Cargo de Lautaro: "Founder & Full Stack Developer" (el sitio actual dice Co-Founder en una parte y Founder en otra).
 4. Imagen/estado de Waste Treatment (hoy tipográfica, "En desarrollo") y destino de `public/images/unocore.png` y `cms.png` (no usadas; sin contexto de proyecto).
-5. Declaración "En producción" de Nexo: tomada del artículo y páginas actuales.
+5. Declaración "En producción" de Elio: tomada del artículo y páginas actuales.
 6. Hero: las imágenes conceptuales no estaban disponibles; se siguió la descripción del brief.
 7. Fuera de alcance por ahora: Analytics (`@vercel/analytics` queda igual), DNS/deploy no tocados. Falta definir config de deploy (se quitó `netlify.toml` de la copia; la original sigue intacta).

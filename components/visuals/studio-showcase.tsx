@@ -4,13 +4,13 @@ import { cn } from "@/lib/utils"
 import { useT } from "@/lib/i18n/client"
 import { LiquidOrb } from "@/components/visuals/liquid-orb"
 import { BrowserBar, d, DeviceStage, Laptop, Phone, Toast, type Scene } from "@/components/visuals/device-stage"
-import { Chat, NexoPanel } from "@/components/visuals/ecosystem-showcase"
+import { Chat, ElioPanel } from "@/components/visuals/ecosystem-showcase"
 
 /**
  * Hero: lo que hace el estudio, en una notebook y un celular.
  * 1) Sitios web: proyecto real (Waste Treatment, capturas del sitio).
  * 2) Sistemas a medida: panel de gestión ilustrativo (datos ficticios).
- * 3) Productos: Nexo atendiendo una reserva (negocio ficticio).
+ * 3) Productos: Elio atendiendo una reserva (negocio ficticio).
  */
 const SCENES: readonly Scene[] = [
   { id: "web", label: "", hint: "", ms: 5400 },
@@ -35,7 +35,7 @@ export function StudioShowcase({ maxHeight }: { maxHeight?: string }) {
             <div key={k} className="absolute inset-0">
               {s === 0 && <WtDesktop />}
               {s === 1 && <OpsDashboard />}
-              {s === 2 && <NexoPanel />}
+              {s === 2 && <ElioPanel />}
             </div>
           </Laptop>
 
@@ -50,7 +50,7 @@ export function StudioShowcase({ maxHeight }: { maxHeight?: string }) {
           <div key={`n-${k}`} className="pointer-events-none absolute left-[330px] top-[0px] z-20 w-[226px]">
             {s === 0 && <Toast delay={1200} dot="bg-[#13245a]" {...toast("wt")} badge="WT" />}
             {s === 1 && <Toast delay={3000} dot="bg-ink" {...toast("ops")} badge="OP" />}
-            {s === 2 && <Toast delay={3900} dot="bg-white ring-1 ring-ink/10" {...toast("nexo")} logo="/brand/nexo-mark.png" />}
+            {s === 2 && <Toast delay={3900} dot="bg-white ring-1 ring-ink/10" {...toast("nexo")} logo="/brand/elio-mark.png" />}
           </div>
         </>
       )}

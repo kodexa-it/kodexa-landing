@@ -1,7 +1,7 @@
 {
   "crumb": "Qué aprendimos construyendo un SaaS",
-  "eyebrow": "Detrás de escena · Nexo",
-  "lead": "Construir Nexo nos obligó a tomar decisiones sobre producto, arquitectura, experiencia de usuario, inteligencia artificial y pagos. Esto es parte de lo que fuimos aprendiendo en el camino — y todavía estamos aprendiendo.",
+  "eyebrow": "Detrás de escena · Elio",
+  "lead": "Construir Elio nos obligó a tomar decisiones sobre producto, arquitectura, experiencia de usuario, inteligencia artificial y pagos. Esto es parte de lo que fuimos aprendiendo en el camino — y todavía estamos aprendiendo.",
   "byline": "Por {name} — Founder, Kodexa · {time} de lectura",
   "cta": "Iniciar proyecto",
   "keywords": [
@@ -15,15 +15,15 @@
   "blocks": [
     {
       "t": "p",
-      "x": "En Kodexa venimos construyendo sitios y sistemas para otros negocios. Nexo nació de una pregunta distinta: ¿qué pasa si construimos nuestro propio producto, de punta a punta, en vez de solo lo que un cliente nos pide?"
+      "x": "En Kodexa venimos construyendo sitios y sistemas para otros negocios. Elio nació de una pregunta distinta: ¿qué pasa si construimos nuestro propio producto, de punta a punta, en vez de solo lo que un cliente nos pide?"
     },
     {
       "t": "p",
-      "x": "Nexo es un asistente con inteligencia artificial que aprende cómo funciona un negocio y ayuda a atender clientes, responder consultas, gestionar reservas y centralizar su información en un solo lugar. Podés conocer [la página de Nexo](/productos/nexo) en nuestros productos."
+      "x": "Elio es un asistente con inteligencia artificial que aprende cómo funciona un negocio y ayuda a atender clientes, responder consultas, gestionar reservas y centralizar su información en un solo lugar. Podés conocer [la página de Elio](/productos/nexo) en nuestros productos."
     },
     {
       "t": "pi",
-      "x": "Una aclaración honesta antes de seguir: Nexo ya está en producción con negocios reales, pero sigue evolucionando, y este texto no es la historia de un éxito ya resuelto. Es un registro de las decisiones que fuimos tomando mientras lo construíamos, y de lo que aprendimos en el camino."
+      "x": "Una aclaración honesta antes de seguir: Elio ya está en producción con negocios reales, pero sigue evolucionando, y este texto no es la historia de un éxito ya resuelto. Es un registro de las decisiones que fuimos tomando mientras lo construíamos, y de lo que aprendimos en el camino."
     },
     {
       "t": "h2",
@@ -43,7 +43,7 @@
     },
     {
       "t": "p",
-      "x": "No tuvimos una validación de mercado clásica con métricas de adquisición. Pero sí decidimos, desde el principio, no asumir qué necesitaba cada negocio. Por eso construimos una herramienta simple de autoevaluación: quien está interesado cuenta cómo funciona su negocio y qué quiere mejorar, y a partir de esa respuesta entendemos si Nexo tiene sentido para su caso y qué plan se ajusta mejor."
+      "x": "No tuvimos una validación de mercado clásica con métricas de adquisición. Pero sí decidimos, desde el principio, no asumir qué necesitaba cada negocio. Por eso construimos una herramienta simple de autoevaluación: quien está interesado cuenta cómo funciona su negocio y qué quiere mejorar, y a partir de esa respuesta entendemos si Elio tiene sentido para su caso y qué plan se ajusta mejor."
     },
     {
       "t": "p",
@@ -55,7 +55,7 @@
     },
     {
       "t": "p",
-      "x": "La decisión de producto más importante que tomamos con Nexo no fue técnica: fue de experiencia. La mayoría de los productos con IA agregan un chat en una esquina y le piden al usuario que configure todo por formularios aparte. Nosotros dimos vuelta esa lógica: **hablar con Nexo es configurar Nexo**. El dueño del negocio le cuenta a Nexo qué hace, qué servicios ofrece, sus precios, horarios y políticas — y esa conversación se convierte directamente en la configuración real del negocio."
+      "x": "La decisión de producto más importante que tomamos con Elio no fue técnica: fue de experiencia. La mayoría de los productos con IA agregan un chat en una esquina y le piden al usuario que configure todo por formularios aparte. Nosotros dimos vuelta esa lógica: **hablar con Elio es configurar Elio**. El dueño del negocio le cuenta a Elio qué hace, qué servicios ofrece, sus precios, horarios y políticas — y esa conversación se convierte directamente en la configuración real del negocio."
     },
     {
       "t": "p",
@@ -67,7 +67,7 @@
     },
     {
       "t": "p",
-      "x": "Un SaaS no es una sola aplicación. Es, como mínimo, dos: el producto que usa el cliente final, y el sistema interno que el propio negocio necesita para operarlo. Nexo está construido sobre Next.js y PostgreSQL, con autenticación propia y una arquitectura pensada para sostener múltiples negocios, cada uno con su propia configuración y sus propios planes."
+      "x": "Un SaaS no es una sola aplicación. Es, como mínimo, dos: el producto que usa el cliente final, y el sistema interno que el propio negocio necesita para operarlo. Elio está construido sobre Next.js y PostgreSQL, con autenticación propia y una arquitectura pensada para sostener múltiples negocios, cada uno con su propia configuración y sus propios planes."
     },
     {
       "t": "p",
@@ -91,7 +91,7 @@
     },
     {
       "t": "p",
-      "x": "Meter inteligencia artificial en un producto no es agregar un chat. Es decidir en qué parte del producto la IA reemplaza una fricción real. En Nexo, la IA no es una funcionalidad más: es la forma en que el negocio se configura y la forma en que sus clientes reciben respuestas. Eso significa entrenarla con información real del negocio —servicios, precios, horarios, preguntas frecuentes, políticas— y no con respuestas genéricas."
+      "x": "Meter inteligencia artificial en un producto no es agregar un chat. Es decidir en qué parte del producto la IA reemplaza una fricción real. En Elio, la IA no es una funcionalidad más: es la forma en que el negocio se configura y la forma en que sus clientes reciben respuestas. Eso significa entrenarla con información real del negocio —servicios, precios, horarios, preguntas frecuentes, políticas— y no con respuestas genéricas."
     },
     {
       "t": "p",
@@ -115,7 +115,7 @@
     },
     {
       "t": "p",
-      "x": "Con Nexo en producción y negocios reales operando, sentimos la diferencia entre \"que funcione\" y \"que esté listo para operar un negocio real\". Pagos que no pueden fallar, un panel de soporte para resolver problemas de un cliente sin tocar la base de datos a mano, códigos promocionales, seguimiento de leads. Ninguna de esas cosas es la funcionalidad principal del producto, pero todas son necesarias para que exista como negocio y no solo como demo."
+      "x": "Con Elio en producción y negocios reales operando, sentimos la diferencia entre \"que funcione\" y \"que esté listo para operar un negocio real\". Pagos que no pueden fallar, un panel de soporte para resolver problemas de un cliente sin tocar la base de datos a mano, códigos promocionales, seguimiento de leads. Ninguna de esas cosas es la funcionalidad principal del producto, pero todas son necesarias para que exista como negocio y no solo como demo."
     },
     {
       "t": "h2",
@@ -123,7 +123,7 @@
     },
     {
       "t": "p",
-      "x": "Si hay algo que revisamos en el camino fue la forma de comunicar el producto. La primera versión de la landing de Nexo no explicaba bien cuál era el verdadero diferencial, y tuvimos que rediseñarla para que quedara claro desde los primeros segundos que hablar con Nexo es configurar Nexo. A veces lo que hay que iterar no es el código: es cómo explicás lo que construiste."
+      "x": "Si hay algo que revisamos en el camino fue la forma de comunicar el producto. La primera versión de la landing de Elio no explicaba bien cuál era el verdadero diferencial, y tuvimos que rediseñarla para que quedara claro desde los primeros segundos que hablar con Elio es configurar Elio. A veces lo que hay que iterar no es el código: es cómo explicás lo que construiste."
     },
     {
       "t": "h2",
@@ -135,7 +135,7 @@
     },
     {
       "t": "closing",
-      "x": "Construir Nexo nos enseñó algo simple: una buena idea necesita mucho más que código para convertirse en producto. Si tenés una idea, un proceso que querés digitalizar o un producto que querés llevar a producción, podemos ayudarte a construirlo."
+      "x": "Construir Elio nos enseñó algo simple: una buena idea necesita mucho más que código para convertirse en producto. Si tenés una idea, un proceso que querés digitalizar o un producto que querés llevar a producción, podemos ayudarte a construirlo."
     }
   ],
   "related": {

@@ -32,7 +32,7 @@
         "href": "#ecosistema"
       }
     ],
-    "visualLabel": "Abstract composition: a core connected to Nodo, Nexo, web, APIs, data and infrastructure."
+    "visualLabel": "Abstract composition: a core connected to Nodo, Elio, web, APIs, data and infrastructure."
   },
   "studio": {
     "eyebrow": "The studio",
@@ -102,7 +102,7 @@
       },
       {
         "title": "Customer service at any hour",
-        "text": "Nexo answers and schedules even while you're busy or outside business hours."
+        "text": "Elio answers and schedules even while you're busy or outside business hours."
       },
       {
         "title": "Every inquiry followed up",
@@ -114,10 +114,10 @@
       }
     ],
     "ownEyebrow": "Our own products",
-    "ownTitle": "Nexo and Nodo: ready to use, with plans and setup.",
+    "ownTitle": "Elio and Nodo: ready to use, with plans and setup.",
     "note": "Our own products are different from custom development: they're used as they are. If you need something built from scratch for your operations, that's the studio's work.",
     "ecoButton": "Add the ecosystem",
-    "ecoMessage": "Hi Kodexa! I'd like to know more about Nexo and Nodo for my business.",
+    "ecoMessage": "Hi Kodexa! I'd like to know more about Elio and Nodo for my business.",
     "customButton": "I need custom development",
     "customMessage": "Hi Kodexa! I need a custom solution built for my business."
   },
@@ -169,13 +169,13 @@
         "Leads, contacts and opportunities organized by stage",
         "Tasks and follow-up for every salesperson",
         "Team roles and data isolated per company",
-        "Inquiries from Nexo arrive as leads automatically"
+        "Inquiries from Elio arrive as leads automatically"
       ],
       "cta": "Discover Nodo",
       "imageAlt": "Home page of nodo.kodexa.ar, Kodexa's CRM"
     },
     "nexo": {
-      "name": "Nexo",
+      "name": "Elio",
       "kicker": "Digital assistant",
       "desc": "A new way to connect your business with its customers and automate its operations.",
       "benefits": [
@@ -183,7 +183,7 @@
         "Books appointments based on your availability",
         "Pause it and take over whenever you want"
       ],
-      "cta": "Discover Nexo"
+      "cta": "Discover Elio"
     },
     "visit": "Visit site",
     "note": "Our own products are used as they are, with plans and setup. If you need something built from scratch, that's what custom development is for."
@@ -279,7 +279,7 @@
         "cta": "Discover Nodo"
       },
       "nexo": {
-        "name": "Nexo",
+        "name": "Elio",
         "text": "AI assistant for WhatsApp. It answers questions, books appointments and every conversation reaches Nodo as a lead.",
         "tags": [
           "WhatsApp",
@@ -287,7 +287,7 @@
           "AI replies"
         ],
         "href": "/productos/nexo",
-        "cta": "Discover Nexo"
+        "cta": "Discover Elio"
       },
       "web": {
         "name": "Web development",

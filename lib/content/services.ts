@@ -298,8 +298,8 @@ export const services: Service[] = [
     pricingNote: "A consultar: se estima según el proyecto, la cantidad de módulos y las integraciones.",
     evidence: {
       eyebrow: "Con la misma lógica",
-      title: "Nexo se construyó así",
-      text: "El panel interno de Nexo —planes, leads, códigos promocionales— es software a medida: nadie lo ve desde afuera, pero sin él el producto no se puede operar.",
+      title: "Elio se construyó así",
+      text: "El panel interno de Elio —planes, leads, códigos promocionales— es software a medida: nadie lo ve desde afuera, pero sin él el producto no se puede operar.",
       href: "/recursos/que-aprendimos-construyendo-un-saas-desde-cero",
       linkLabel: "Leer qué aprendimos",
     },
@@ -360,10 +360,10 @@ export const services: Service[] = [
     pricingNote: "Definimos el alcance y el presupuesto después de entender tu proyecto.",
     evidence: {
       eyebrow: "Producto propio",
-      title: "Nexo, una plataforma de Kodexa",
-      text: "Nexo es una plataforma con autenticación, panel de administración y suscripciones que desarrollamos internamente. Es la mejor evidencia de lo que podemos construir.",
+      title: "Elio, una plataforma de Kodexa",
+      text: "Elio es una plataforma con autenticación, panel de administración y suscripciones que desarrollamos internamente. Es la mejor evidencia de lo que podemos construir.",
       href: "/productos/nexo",
-      linkLabel: "Conocer Nexo",
+      linkLabel: "Conocer Elio",
     },
     faq: [
       {
@@ -420,10 +420,10 @@ export const services: Service[] = [
     pricingNote: "Definimos el alcance de la primera versión y el presupuesto según lo que necesite tu producto.",
     evidence: {
       eyebrow: "Producto propio",
-      title: "Nexo: un SaaS que construimos nosotros",
-      text: "Nexo es un asistente con inteligencia artificial para negocios, ya en producción. Es la prueba de que sabemos construir un producto SaaS de punta a punta, no solo sitios web.",
+      title: "Elio: un SaaS que construimos nosotros",
+      text: "Elio es un asistente con inteligencia artificial para negocios, ya en producción. Es la prueba de que sabemos construir un producto SaaS de punta a punta, no solo sitios web.",
       href: "/productos/nexo",
-      linkLabel: "Conocer Nexo",
+      linkLabel: "Conocer Elio",
     },
     faq: [
       {
@@ -438,7 +438,7 @@ export const services: Service[] = [
       },
       {
         question: "¿Kodexa tiene experiencia desarrollando productos propios?",
-        answer: "Sí. Nexo es un producto SaaS propio de Kodexa, en producción, con inteligencia artificial, integración con WhatsApp y sistema de suscripciones.",
+        answer: "Sí. Elio es un producto SaaS propio de Kodexa, en producción, con inteligencia artificial, integración con WhatsApp y sistema de suscripciones.",
       },
       faqArgentina,
     ],

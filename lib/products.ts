@@ -3,12 +3,12 @@ export type LeadType = "web" | "software" | "product" | "other"
 
 export const products = {
   nexo: {
-    name: "Nexo",
-    badge: "NX",
-    tagline: "Tu asistente digital.",
+    name: "Elio",
+    badge: "EL",
+    tagline: "Tu asistente comercial.",
     description:
       "Atiende a tus clientes por WhatsApp, responde consultas y gestiona reservas por vos, usando la información real de tu negocio.",
-    cta: "Conocer Nexo",
+    cta: "Conocer Elio",
     href: "/productos/nexo",
   },
   nodo: {
@@ -32,7 +32,7 @@ export const ecosystem = [
   },
   {
     key: "nexo",
-    name: "NEXO",
+    name: "ELIO",
     title: "Atención y automatización.",
     hook: "Hacé que puedan atenderte.",
     href: "/productos/nexo",

@@ -6,7 +6,7 @@ export const site = {
   locale: "es_AR",
   tagline: "Estudio digital de diseño y desarrollo",
   description:
-    "Diseñamos y desarrollamos sitios web, aplicaciones y sistemas a medida para negocios. Además, Nexo (asistente digital) y Nodo (CRM), nuestras propias soluciones.",
+    "Diseñamos y desarrollamos sitios web, aplicaciones y sistemas a medida para negocios. Además, Elio (asistente comercial) y Nodo (CRM), nuestras propias soluciones.",
   whatsappNumber: "5491178148150",
   instagram: "https://www.instagram.com/kodexa.it/",
   linkedin: "https://www.linkedin.com/in/kodexa-it-58623a446/",

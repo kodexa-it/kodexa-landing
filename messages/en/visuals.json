@@ -12,7 +12,7 @@
       },
       {
         "label": "Products",
-        "hint": "Nexo and Nodo"
+        "hint": "Elio and Nodo"
       }
     ],
     "toasts": {
@@ -28,14 +28,14 @@
       },
       "nexo": {
         "title": "New booking",
-        "text": "Handled by Nexo, no intervention",
-        "app": "Nexo"
+        "text": "Handled by Elio, no intervention",
+        "app": "Elio"
       }
     },
     "wtUrl": "Waste Treatment · corporate website",
     "wtDesktopAlt": "Waste Treatment corporate website, desktop version",
     "wtLogoAlt": "Waste Treatment logo",
-    "nexoLogoAlt": "Nexo logo"
+    "nexoLogoAlt": "Elio logo"
   },
   "ops": {
     "brand": "Operations",
@@ -109,14 +109,14 @@
     }
   },
   "eco": {
-    "navLabel": "Walkthrough: how your website, Nexo and Nodo work together",
+    "navLabel": "Walkthrough: how your website, Elio and Nodo work together",
     "scenes": [
       {
         "label": "Your website",
         "hint": "receives the inquiry"
       },
       {
-        "label": "Nexo",
+        "label": "Elio",
         "hint": "replies and schedules"
       },
       {
@@ -128,11 +128,11 @@
       "nexo": {
         "title": "New booking",
         "text": "Court 2 · tomorrow 7:00 PM",
-        "app": "Nexo"
+        "app": "Elio"
       },
       "nodo": {
         "title": "New lead",
-        "text": "Martín G. · came from Nexo",
+        "text": "Martín G. · came from Elio",
         "app": "Nodo"
       }
     },
@@ -189,7 +189,7 @@
     },
     "board": {
       "title": "Opportunities",
-      "sync": "Synced with Nexo",
+      "sync": "Synced with Elio",
       "cols": [
         {
           "t": "New",
@@ -241,11 +241,11 @@
         }
       ],
       "leadDetail": "Court 2 · Thu 7 PM",
-      "viaNexo": "via Nexo",
+      "viaElio": "via Elio",
       "task": "Task: offer a monthly pass"
     },
     "chat": {
-      "status": "Nexo assistant · online",
+      "status": "Elio assistant · online",
       "today": "Today",
       "q1": "Hi! Do you have a court tomorrow at 7?",
       "a1": "Hi! Yes, **Court 2** is free tomorrow at 7:00 PM. Shall I book it for you?",

@@ -42,14 +42,14 @@
     "tienda-online": "Tienda online",
     "sistema-a-medida": "Sistema a medida",
     "automatizacion": "Automatización",
-    "nexo": "Nexo",
+    "nexo": "Elio",
     "nodo": "Nodo",
     "otro": "Otro"
   },
   "interests": {
-    "nexo": "Nexo — asistente digital",
+    "nexo": "Elio — asistente comercial",
     "nodo": "Nodo — CRM",
-    "bundle": "Nexo + Nodo",
+    "bundle": "Elio + Nodo",
     "unknown": "Todavía no sé cuál"
   },
   "errors": {

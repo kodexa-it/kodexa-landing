@@ -264,8 +264,8 @@ export const servicesEn: Service[] = [
     pricingNote: "On request: it is estimated per project, based on the number of modules and integrations.",
     evidence: {
       eyebrow: "Same approach",
-      title: "This is how Nexo was built",
-      text: "Nexo's internal panel — plans, leads, promo codes — is custom software: nobody sees it from the outside, but the product can't be operated without it.",
+      title: "This is how Elio was built",
+      text: "Elio's internal panel — plans, leads, promo codes — is custom software: nobody sees it from the outside, but the product can't be operated without it.",
       href: "/recursos/que-aprendimos-construyendo-un-saas-desde-cero",
       linkLabel: "Read what we learned",
     },
@@ -326,10 +326,10 @@ export const servicesEn: Service[] = [
     pricingNote: "We define the scope and the quote after understanding your project.",
     evidence: {
       eyebrow: "Our own product",
-      title: "Nexo, a Kodexa platform",
-      text: "Nexo is a platform with authentication, an admin panel and subscriptions that we built in-house. It's the best evidence of what we can build.",
+      title: "Elio, a Kodexa platform",
+      text: "Elio is a platform with authentication, an admin panel and subscriptions that we built in-house. It's the best evidence of what we can build.",
       href: "/productos/nexo",
-      linkLabel: "Meet Nexo",
+      linkLabel: "Meet Elio",
     },
     faq: [
       {
@@ -386,10 +386,10 @@ export const servicesEn: Service[] = [
     pricingNote: "We define the scope of the first version and the quote according to what your product needs.",
     evidence: {
       eyebrow: "Our own product",
-      title: "Nexo: a SaaS we built ourselves",
-      text: "Nexo is an AI assistant for businesses, already in production. It's proof that we can build a SaaS product end to end, not just websites.",
+      title: "Elio: a SaaS we built ourselves",
+      text: "Elio is an AI assistant for businesses, already in production. It's proof that we can build a SaaS product end to end, not just websites.",
       href: "/productos/nexo",
-      linkLabel: "Meet Nexo",
+      linkLabel: "Meet Elio",
     },
     faq: [
       {
@@ -404,7 +404,7 @@ export const servicesEn: Service[] = [
       },
       {
         question: "Does Kodexa have experience building its own products?",
-        answer: "Yes. Nexo is Kodexa's own SaaS product, in production, with artificial intelligence, WhatsApp integration and a subscription system.",
+        answer: "Yes. Elio is Kodexa's own SaaS product, in production, with artificial intelligence, WhatsApp integration and a subscription system.",
       },
       faqInternational,
     ],

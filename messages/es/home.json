@@ -32,7 +32,7 @@
         "href": "#ecosistema"
       }
     ],
-    "visualLabel": "Composición abstracta: un núcleo con conexiones hacia Nodo, Nexo, web, APIs, datos e infraestructura."
+    "visualLabel": "Composición abstracta: un núcleo con conexiones hacia Nodo, Elio, web, APIs, datos e infraestructura."
   },
   "studio": {
     "eyebrow": "El estudio",
@@ -102,7 +102,7 @@
       },
       {
         "title": "Atención a cualquier hora",
-        "text": "Nexo responde y agenda aunque vos estés atendiendo o fuera de horario."
+        "text": "Elio responde y agenda aunque vos estés atendiendo o fuera de horario."
       },
       {
         "title": "Cada consulta con seguimiento",
@@ -114,10 +114,10 @@
       }
     ],
     "ownEyebrow": "Productos propios",
-    "ownTitle": "Nexo y Nodo: listos para usar, con planes y configuración.",
+    "ownTitle": "Elio y Nodo: listos para usar, con planes y configuración.",
     "note": "Los productos propios son distintos del desarrollo a medida: se usan tal como están. Si necesitás algo construido desde cero para tu operación, ese es el trabajo del estudio.",
     "ecoButton": "Quiero sumar el ecosistema",
-    "ecoMessage": "Hola Kodexa! Quiero saber más sobre Nexo y Nodo para mi negocio.",
+    "ecoMessage": "Hola Kodexa! Quiero saber más sobre Elio y Nodo para mi negocio.",
     "customButton": "Necesito desarrollo a medida",
     "customMessage": "Hola Kodexa! Necesito desarrollar una solución a medida para mi negocio."
   },
@@ -169,21 +169,21 @@
         "Leads, contactos y oportunidades ordenados por etapa",
         "Tareas y seguimiento para cada vendedor",
         "Roles para tu equipo y datos aislados por empresa",
-        "Las consultas de Nexo entran solas como leads"
+        "Las consultas de Elio entran solas como leads"
       ],
       "cta": "Conocé Nodo",
       "imageAlt": "Inicio de nodo.kodexa.ar, el CRM de Kodexa"
     },
     "nexo": {
-      "name": "Nexo",
-      "kicker": "Asistente digital",
+      "name": "Elio",
+      "kicker": "Asistente comercial",
       "desc": "Una nueva forma de conectar tu negocio con sus clientes y automatizar su operación.",
       "benefits": [
         "Atiende por WhatsApp con la información real de tu negocio",
         "Agenda turnos según tu disponibilidad",
         "Podés pausarlo y tomar el control cuando quieras"
       ],
-      "cta": "Conocé Nexo"
+      "cta": "Conocé Elio"
     },
     "visit": "Visitar sitio",
     "note": "Los productos propios se usan tal como están, con planes y configuración. Si necesitás algo construido desde cero, ese es el trabajo de desarrollo a medida."
@@ -279,7 +279,7 @@
         "cta": "Conocer Nodo"
       },
       "nexo": {
-        "name": "Nexo",
+        "name": "Elio",
         "text": "Asistente con IA para WhatsApp. Responde consultas, agenda turnos y cada conversación llega a Nodo como lead.",
         "tags": [
           "WhatsApp",
@@ -287,7 +287,7 @@
           "Respuestas con IA"
         ],
         "href": "/productos/nexo",
-        "cta": "Conocer Nexo"
+        "cta": "Conocer Elio"
       },
       "web": {
         "name": "Desarrollo web",

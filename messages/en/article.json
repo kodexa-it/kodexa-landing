@@ -1,7 +1,7 @@
 {
   "crumb": "What we learned building a SaaS",
-  "eyebrow": "Behind the scenes · Nexo",
-  "lead": "Building Nexo forced us to make decisions about product, architecture, user experience, artificial intelligence and payments. This is part of what we've been learning along the way — and we're still learning.",
+  "eyebrow": "Behind the scenes · Elio",
+  "lead": "Building Elio forced us to make decisions about product, architecture, user experience, artificial intelligence and payments. This is part of what we've been learning along the way — and we're still learning.",
   "byline": "By {name} — Founder, Kodexa · {time} read",
   "cta": "Start a project",
   "keywords": [
@@ -15,15 +15,15 @@
   "blocks": [
     {
       "t": "p",
-      "x": "At Kodexa we've been building websites and systems for other businesses. Nexo started from a different question: what happens if we build our own product, end to end, instead of only what a client asks us for?"
+      "x": "At Kodexa we've been building websites and systems for other businesses. Elio started from a different question: what happens if we build our own product, end to end, instead of only what a client asks us for?"
     },
     {
       "t": "p",
-      "x": "Nexo is an AI-powered assistant that learns how a business works and helps serve customers, answer questions, manage bookings and centralize its information in one place. You can learn more on [the Nexo page](/productos/nexo) in our products."
+      "x": "Elio is an AI-powered assistant that learns how a business works and helps serve customers, answer questions, manage bookings and centralize its information in one place. You can learn more on [the Elio page](/productos/nexo) in our products."
     },
     {
       "t": "pi",
-      "x": "An honest note before we continue: Nexo is already in production with real businesses, but it keeps evolving, and this isn't the story of a success already settled. It's a record of the decisions we made while building it, and of what we learned along the way."
+      "x": "An honest note before we continue: Elio is already in production with real businesses, but it keeps evolving, and this isn't the story of a success already settled. It's a record of the decisions we made while building it, and of what we learned along the way."
     },
     {
       "t": "h2",
@@ -43,7 +43,7 @@
     },
     {
       "t": "p",
-      "x": "We didn't run a classic market validation with acquisition metrics. But from the start we did decide not to assume what each business needed. So we built a simple self-assessment tool: interested people describe how their business works and what they want to improve, and from that answer we understand whether Nexo makes sense for their case and which plan fits best."
+      "x": "We didn't run a classic market validation with acquisition metrics. But from the start we did decide not to assume what each business needed. So we built a simple self-assessment tool: interested people describe how their business works and what they want to improve, and from that answer we understand whether Elio makes sense for their case and which plan fits best."
     },
     {
       "t": "p",
@@ -55,7 +55,7 @@
     },
     {
       "t": "p",
-      "x": "The most important product decision we made with Nexo wasn't technical: it was about experience. Most AI products add a chat in a corner and ask users to configure everything through separate forms. We flipped that logic: **talking to Nexo is configuring Nexo**. The business owner tells Nexo what they do, which services they offer, their prices, hours and policies — and that conversation turns directly into the business's real configuration."
+      "x": "The most important product decision we made with Elio wasn't technical: it was about experience. Most AI products add a chat in a corner and ask users to configure everything through separate forms. We flipped that logic: **talking to Elio is configuring Elio**. The business owner tells Elio what they do, which services they offer, their prices, hours and policies — and that conversation turns directly into the business's real configuration."
     },
     {
       "t": "p",
@@ -67,7 +67,7 @@
     },
     {
       "t": "p",
-      "x": "A SaaS isn't a single application. It's at least two: the product the end customer uses, and the internal system the business itself needs to run it. Nexo is built on Next.js and PostgreSQL, with its own authentication and an architecture designed to support multiple businesses, each with its own configuration and its own plans."
+      "x": "A SaaS isn't a single application. It's at least two: the product the end customer uses, and the internal system the business itself needs to run it. Elio is built on Next.js and PostgreSQL, with its own authentication and an architecture designed to support multiple businesses, each with its own configuration and its own plans."
     },
     {
       "t": "p",
@@ -91,7 +91,7 @@
     },
     {
       "t": "p",
-      "x": "Putting artificial intelligence in a product isn't adding a chat. It's deciding where in the product AI replaces real friction. In Nexo, AI isn't just another feature: it's how the business gets configured and how its customers get answers. That means training it with the business's real information —services, prices, hours, frequently asked questions, policies— and not with generic answers."
+      "x": "Putting artificial intelligence in a product isn't adding a chat. It's deciding where in the product AI replaces real friction. In Elio, AI isn't just another feature: it's how the business gets configured and how its customers get answers. That means training it with the business's real information —services, prices, hours, frequently asked questions, policies— and not with generic answers."
     },
     {
       "t": "p",
@@ -115,7 +115,7 @@
     },
     {
       "t": "p",
-      "x": "With Nexo in production and real businesses operating, we felt the difference between \"it works\" and \"it's ready to run a real business.\" Payments that can't fail, a support panel to resolve a customer's problem without touching the database by hand, promo codes, lead tracking. None of those is the product's main feature, but all of them are necessary for it to exist as a business and not just as a demo."
+      "x": "With Elio in production and real businesses operating, we felt the difference between \"it works\" and \"it's ready to run a real business.\" Payments that can't fail, a support panel to resolve a customer's problem without touching the database by hand, promo codes, lead tracking. None of those is the product's main feature, but all of them are necessary for it to exist as a business and not just as a demo."
     },
     {
       "t": "h2",
@@ -123,7 +123,7 @@
     },
     {
       "t": "p",
-      "x": "If there's something we revisited along the way, it was how we communicated the product. The first version of Nexo's landing page didn't explain the real differentiator well, and we had to redesign it so it was clear from the first seconds that talking to Nexo is configuring Nexo. Sometimes what needs iterating isn't the code: it's how you explain what you built."
+      "x": "If there's something we revisited along the way, it was how we communicated the product. The first version of Elio's landing page didn't explain the real differentiator well, and we had to redesign it so it was clear from the first seconds that talking to Elio is configuring Elio. Sometimes what needs iterating isn't the code: it's how you explain what you built."
     },
     {
       "t": "h2",
@@ -135,7 +135,7 @@
     },
     {
       "t": "closing",
-      "x": "Building Nexo taught us something simple: a good idea needs much more than code to become a product. If you have an idea, a process you want to digitalize or a product you want to take to production, we can help you build it."
+      "x": "Building Elio taught us something simple: a good idea needs much more than code to become a product. If you have an idea, a process you want to digitalize or a product you want to take to production, we can help you build it."
     }
   ],
   "related": {

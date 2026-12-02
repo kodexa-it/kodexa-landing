@@ -1,6 +1,6 @@
 # Kodexa
 
-> Estudio digital argentino de diseño y desarrollo: sitios web, software y sistemas a medida, plataformas, MVP y productos propios (Nexo y Nodo) para pymes y emprendimientos. Digital studio in Argentina: web design and development, custom software and our own products. Sitio en español (https://kodexa.ar) e inglés (https://kodexa.ar/en).
+> Estudio digital argentino de diseño y desarrollo: sitios web, software y sistemas a medida, plataformas, MVP y productos propios (Elio y Nodo) para pymes y emprendimientos. Digital studio in Argentina: web design and development, custom software and our own products. Sitio en español (https://kodexa.ar) e inglés (https://kodexa.ar/en).
 
 ## Servicios
 - [Servicios](https://kodexa.ar/servicios): landing pages, sitios institucionales, software a medida, plataformas web y MVP.
@@ -9,7 +9,7 @@
 - [Desarrollo de MVP y productos SaaS](https://kodexa.ar/servicios/mvp)
 
 ## Productos propios
-- [Productos](https://kodexa.ar/productos): Nexo (asistente digital con IA para WhatsApp y reservas) y Nodo (CRM).
+- [Productos](https://kodexa.ar/productos): Elio (asistente comercial con IA para WhatsApp y reservas) y Nodo (CRM).
 
 ## Trabajo y recursos
 - [Proyectos](https://kodexa.ar/proyectos)

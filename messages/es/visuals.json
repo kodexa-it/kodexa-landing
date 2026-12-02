@@ -12,7 +12,7 @@
       },
       {
         "label": "Productos",
-        "hint": "Nexo y Nodo"
+        "hint": "Elio y Nodo"
       }
     ],
     "toasts": {
@@ -28,14 +28,14 @@
       },
       "nexo": {
         "title": "Nueva reserva",
-        "text": "Atendida por Nexo, sin intervención",
-        "app": "Nexo"
+        "text": "Atendida por Elio, sin intervención",
+        "app": "Elio"
       }
     },
     "wtUrl": "Waste Treatment · sitio institucional",
     "wtDesktopAlt": "Sitio institucional de Waste Treatment en versión escritorio",
     "wtLogoAlt": "Logo de Waste Treatment",
-    "nexoLogoAlt": "Logo de Nexo"
+    "nexoLogoAlt": "Logo de Elio"
   },
   "ops": {
     "brand": "Operaciones",
@@ -109,14 +109,14 @@
     }
   },
   "eco": {
-    "navLabel": "Recorrido: cómo trabajan juntos tu web, Nexo y Nodo",
+    "navLabel": "Recorrido: cómo trabajan juntos tu web, Elio y Nodo",
     "scenes": [
       {
         "label": "Tu web",
         "hint": "recibe la consulta"
       },
       {
-        "label": "Nexo",
+        "label": "Elio",
         "hint": "responde y agenda"
       },
       {
@@ -128,11 +128,11 @@
       "nexo": {
         "title": "Nueva reserva",
         "text": "Cancha 2 · mañana 19:00",
-        "app": "Nexo"
+        "app": "Elio"
       },
       "nodo": {
         "title": "Nuevo lead",
-        "text": "Martín G. · llegó desde Nexo",
+        "text": "Martín G. · llegó desde Elio",
         "app": "Nodo"
       }
     },
@@ -189,7 +189,7 @@
     },
     "board": {
       "title": "Oportunidades",
-      "sync": "Sincronizado con Nexo",
+      "sync": "Sincronizado con Elio",
       "cols": [
         {
           "t": "Nuevos",
@@ -241,11 +241,11 @@
         }
       ],
       "leadDetail": "Cancha 2 · jue 19:00",
-      "viaNexo": "vía Nexo",
+      "viaElio": "vía Elio",
       "task": "Tarea: ofrecer abono mensual"
     },
     "chat": {
-      "status": "Asistente Nexo · en línea",
+      "status": "Asistente Elio · en línea",
       "today": "Hoy",
       "q1": "Hola! ¿Tienen cancha mañana a las 19?",
       "a1": "¡Hola! Sí, mañana a las 19:00 está libre la **Cancha 2**. ¿Te la reservo?",

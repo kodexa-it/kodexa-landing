@@ -15,7 +15,7 @@ export const articlesEn: Article[] = [
   {
     slug: "que-aprendimos-construyendo-un-saas-desde-cero",
     title: "What we learned building a SaaS from scratch",
-    description: "How we built Nexo, our AI-powered SaaS: product, architecture and payment decisions, and what we learned along the way. A behind-the-scenes look.",
+    description: "How we built Elio, our AI-powered SaaS: product, architecture and payment decisions, and what we learned along the way. A behind-the-scenes look.",
     date: "2026-09-08",
     readingTime: "9 min",
     ogImage: "/recursos/que-aprendimos-construyendo-un-saas-og.png",

@@ -78,7 +78,7 @@ export function HeroVisual() {
       <div className="absolute right-[-2%] top-[9%] w-[44%] md:right-[-6%]" style={par(22)}>
         <div className="glass float-b !rounded-[1.25rem] p-3.5 md:p-4">
           <div className="flex items-center gap-2">
-            <span className="grid h-6 w-6 place-items-center rounded-full bg-ink text-[0.55rem] font-semibold text-white">NX</span>
+            <span className="grid h-6 w-6 place-items-center rounded-full bg-ink text-[0.55rem] font-semibold text-white">EL</span>
             <span className="text-[0.7rem] font-medium text-ink">Asistente</span>
             <span className="ml-auto flex gap-1">
               <span className="typing h-1 w-1 rounded-full bg-ink/40" />

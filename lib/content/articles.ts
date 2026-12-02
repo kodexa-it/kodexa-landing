@@ -22,7 +22,7 @@ export const articles: Article[] = [
   {
     slug: "que-aprendimos-construyendo-un-saas-desde-cero",
     title: "Qué aprendimos construyendo un SaaS desde cero",
-    description: "Cómo construimos Nexo, nuestro SaaS con IA: decisiones de producto, arquitectura y pagos, y lo que aprendimos en el camino. Un vistazo detrás de escena.",
+    description: "Cómo construimos Elio, nuestro SaaS con IA: decisiones de producto, arquitectura y pagos, y lo que aprendimos en el camino. Un vistazo detrás de escena.",
     date: "2026-09-08",
     readingTime: "9 min",
     ogImage: "/recursos/que-aprendimos-construyendo-un-saas-og.png",

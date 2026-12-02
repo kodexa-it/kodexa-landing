@@ -7,7 +7,7 @@ import { Link } from "@/components/i18n/link"
 /**
  * Mapa del ecosistema Kodexa. Kodexa es el núcleo de desarrollo e integración;
  * alrededor, seis piezas. Las líneas sólidas son conexiones que existen hoy
- * (Nexo → Nodo, sitio → Nexo); las punteadas se desarrollan según cada proyecto.
+ * (Elio → Nodo, sitio → Elio); las punteadas se desarrollan según cada proyecto.
  * Nada sugiere integraciones técnicas que no existen.
  */
 

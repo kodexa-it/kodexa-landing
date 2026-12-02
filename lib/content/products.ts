@@ -15,7 +15,7 @@ export type Product = {
   site?: { url: string; label: string; image: string; imageAlt: string }
   tagline: string
   summary: string
-  /** Estado real. Nexo: en producción (fuente: artículo publicado). Nodo: ver nota. */
+  /** Estado real. Elio: en producción (fuente: artículo publicado). Nodo: ver nota. */
   status: string
   statusTone: "live" | "building"
   eyebrow: string
@@ -41,40 +41,40 @@ export type Product = {
 export const products: Record<Product["slug"], Product> = {
   nexo: {
     slug: "nexo",
-    name: "Nexo",
-    badge: "NX",
-    logo: "/brand/nexo-mark.png",
+    name: "Elio",
+    badge: "EL",
+    logo: "/brand/elio-mark.png",
     site: {
       url: "https://nexo.kodexa.ar/",
       label: "nexo.kodexa.ar",
-      image: "/images/nexo.png",
+      image: "/images/elio.png",
       imageAlt: "Inicio de nexo.kodexa.ar: el asistente inteligente para tu negocio",
     },
-    tagline: "Tu asistente digital.",
+    tagline: "Tu asistente comercial.",
     summary:
       "Atiende a tus clientes por WhatsApp, responde consultas y gestiona reservas por vos, usando la información real de tu negocio.",
     status: "En producción",
     statusTone: "live",
     eyebrow: "Producto Kodexa",
-    heroTitle: "Nexo: tu asistente digital para atender y gestionar tu negocio",
+    heroTitle: "Elio: tu asistente comercial para atender y gestionar tu negocio",
     heroLead:
-      "Una solución de Kodexa para mejorar y automatizar la atención de tu negocio. Nexo aprende cómo trabajás y ayuda a atender clientes, responder consultas y gestionar reservas.",
-    cta: "Conocer Nexo",
+      "Una solución de Kodexa para mejorar y automatizar la atención de tu negocio. Elio aprende cómo trabajás y ayuda a atender clientes, responder consultas y gestionar reservas.",
+    cta: "Conocer Elio",
     problem:
       "Muchos negocios pierden tiempo respondiendo las mismas preguntas, gestionando reservas manualmente y con su información repartida entre WhatsApp, planillas y la memoria de alguien del equipo.",
     solution:
-      "Nexo centraliza esa operación en un asistente que conoce tu negocio: atiende a tus clientes por WhatsApp, responde consultas y gestiona las reservas, con un panel de administración para tenerlo todo bajo control.",
+      "Elio centraliza esa operación en un asistente que conoce tu negocio: atiende a tus clientes por WhatsApp, responde consultas y gestiona las reservas, con un panel de administración para tenerlo todo bajo control.",
     benefits: [
-      { title: "Menos tiempo respondiendo lo mismo", text: "Nexo responde las consultas frecuentes con la información de tu negocio, para que vos te dediques a atender." },
+      { title: "Menos tiempo respondiendo lo mismo", text: "Elio responde las consultas frecuentes con la información de tu negocio, para que vos te dediques a atender." },
       { title: "Reservas sin coordinar a mano", text: "Los clientes reservan según tu disponibilidad real, por WhatsApp o desde tu sitio, sin idas y vueltas." },
       { title: "Todo en un solo lugar", text: "Servicios, horarios, reservas y conversaciones centralizados, no repartidos entre chats y planillas." },
       { title: "Vos tenés el control", text: "Podés pausar el asistente en cualquier conversación, tomar el control y revisar cada cambio que propone antes de aplicarlo." },
     ],
     stepsTitle: "Cómo funciona",
     steps: [
-      { title: "Contale cómo funciona tu negocio", text: "Conversás con Nexo para cargar tus servicios, horarios y preguntas frecuentes. Vos confirmás lo que se guarda." },
-      { title: "Conectá tu WhatsApp", text: "Vinculás tu número con un código QR y Nexo empieza a responder a tus clientes." },
-      { title: "Nexo atiende y gestiona reservas", text: "Responde consultas, agenda turnos con tu disponibilidad y te avisa cuando hace falta que intervenga una persona." },
+      { title: "Contale cómo funciona tu negocio", text: "Conversás con Elio para cargar tus servicios, horarios y preguntas frecuentes. Vos confirmás lo que se guarda." },
+      { title: "Conectá tu WhatsApp", text: "Vinculás tu número con un código QR y Elio empieza a responder a tus clientes." },
+      { title: "Elio atiende y gestiona reservas", text: "Responde consultas, agenda turnos con tu disponibilidad y te avisa cuando hace falta que intervenga una persona." },
     ],
     featuresTitle: "Funcionalidades",
     features: [
@@ -83,24 +83,24 @@ export const products: Record<Product["slug"], Product> = {
       { title: "Gestión de reservas y turnos", text: "Horarios, servicios y recursos (canchas, salas, profesionales) con disponibilidad calculada automáticamente." },
       { title: "Señas y comprobantes", text: "Pedí una seña para confirmar el turno y revisá los comprobantes desde el mismo panel." },
       { title: "Sitio público con reserva online", text: "Una página de tu negocio, con widget de reservas, generada a partir de tus datos." },
-      { title: "Carta digital con QR", text: "Subí tu carta en PDF y compartila con un código QR." },
+      { title: "Leads calificados", text: "Elio identifica a cada interesado, registra qué necesita y lo califica. Si usás Nodo, puede enviarlo a tu CRM." },
       { title: "Panel de administración", text: "Turnos, estadísticas y notificaciones para gestionar el negocio desde un solo lugar." },
       { title: "Planes y suscripción", text: "Planes de pago con Mercado Pago para empezar de forma simple." },
     ],
     ecosystemIntro:
-      "Nexo funciona por sí solo. Si además tenés Nodo, las reservas que entran por Nexo se convierten en leads dentro de tu CRM, y tu web puede ser el punto de partida.",
+      "Elio funciona por sí solo. Si además tenés Nodo, las reservas que entran por Elio se convierten en leads dentro de tu CRM, y tu web puede ser el punto de partida.",
     technical:
       "Construido sobre Next.js y PostgreSQL, con modelos de lenguaje para el asistente conversacional y una integración directa con WhatsApp. La arquitectura está pensada para sostener suscripciones, múltiples negocios y crecimiento a largo plazo.",
     contact: {
-      title: "Quiero conocer Nexo",
-      description: "Contanos cómo es tu negocio y cómo atendés hoy a tus clientes. Te mostramos cómo podría ayudarte Nexo.",
-      submitLabel: "Quiero conocer Nexo",
+      title: "Quiero conocer Elio",
+      description: "Contanos cómo es tu negocio y cómo atendés hoy a tus clientes. Te mostramos cómo podría ayudarte Elio.",
+      submitLabel: "Quiero conocer Elio",
       interest: "nexo",
     },
-    metaTitle: "Nexo | Asistente digital para negocios",
+    metaTitle: "Elio | Asistente comercial para negocios",
     metaDescription:
-      "Nexo es el asistente digital de Kodexa: atiende a tus clientes por WhatsApp, responde consultas y gestiona reservas con la información real de tu negocio.",
-    keywords: ["asistente digital para negocios", "asistente con inteligencia artificial", "atención por WhatsApp", "reservas online", "Nexo"],
+      "Elio es el asistente comercial de Kodexa: atiende a tus clientes por WhatsApp, responde consultas y gestiona reservas con la información real de tu negocio.",
+    keywords: ["asistente comercial para negocios", "asistente con inteligencia artificial", "atención por WhatsApp", "reservas online", "Elio"],
   },
   nodo: {
     slug: "nodo",
@@ -145,7 +145,7 @@ export const products: Record<Product["slug"], Product> = {
       { title: "Información comercial", text: "Etiquetas, estados y campos personalizados para adaptar el CRM a cómo trabaja tu negocio." },
     ],
     ecosystemIntro:
-      "Nodo funciona por sí solo. Si además usás Nexo, las reservas que entran por el asistente se convierten en leads dentro de tu CRM, con su origen identificado.",
+      "Nodo funciona por sí solo. Si además usás Elio, las reservas que entran por el asistente se convierten en leads dentro de tu CRM, con su origen identificado.",
     contact: {
       title: "Quiero conocer Nodo",
       description: "Contanos cómo hacés hoy el seguimiento de tus clientes. Te mostramos cómo podría ayudarte Nodo.",
@@ -162,6 +162,6 @@ export const productList = [products.nexo, products.nodo]
 
 export const ecosystem = [
   { key: "web", name: "Web", title: "Tu presencia digital.", hook: "Hacé que te encuentren.", href: "/servicios/desarrollo-web" },
-  { key: "nexo", name: "Nexo", title: "Atención y automatización.", hook: "Hacé que puedan atenderte.", href: "/productos/nexo" },
+  { key: "nexo", name: "Elio", title: "Atención y automatización.", hook: "Hacé que puedan atenderte.", href: "/productos/nexo" },
   { key: "nodo", name: "Nodo", title: "Gestión comercial.", hook: "Hacé que puedas organizar lo que pasa con tus clientes.", href: "/productos/nodo" },
 ] as const

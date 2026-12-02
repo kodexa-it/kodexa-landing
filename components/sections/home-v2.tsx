@@ -133,7 +133,7 @@ export async function ProductsShowcase() {
           </div>
         </article>
 
-        {/* Nexo: segundo bloque, oscuro, se superpone */}
+        {/* Elio: segundo bloque, oscuro, se superpone */}
         <article className="on-dark reveal relative z-10 -mt-6 overflow-hidden rounded-[2.25rem] bg-ink-2 text-white shadow-[0_50px_100px_-50px_rgb(16_17_20/0.6)] md:-mt-10 lg:ml-[6%] lg:-mt-24">
           <div aria-hidden="true" className="absolute -left-32 bottom-[-12rem] h-[30rem] w-[30rem] rounded-full bg-[radial-gradient(closest-side,rgb(49_95_232/0.35),transparent)]" />
           <div aria-hidden="true" className="absolute inset-0 bg-[linear-gradient(to_right,rgb(255_255_255/0.04)_1px,transparent_1px)] bg-[size:12.5%_100%]" />
