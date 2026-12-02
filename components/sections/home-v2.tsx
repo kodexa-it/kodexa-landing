@@ -84,7 +84,7 @@ export async function ProductsShowcase() {
   const { locale, t } = await getT()
   const { productList } = getContent(locale)
   const nodo = productList.find((p) => p.slug === "nodo")!
-  const nexo = productList.find((p) => p.slug === "nexo")!
+  const nexo = productList.find((p) => p.slug === "elio")!
   const nodoBenefits = t.raw<string[]>("home.products.nodo.benefits")
   const nexoBenefits = t.raw<string[]>("home.products.nexo.benefits")
 
